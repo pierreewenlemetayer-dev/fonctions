@@ -1,0 +1,80 @@
+:root{font-family:Verdana,Arial,sans-serif;color:#52283b;background:#fff8f2}*{box-sizing:border-box}body{margin:0;min-height:100vh}.app{max-width:1100px;margin:auto;padding:22px 16px;text-align:center}h1{font-size:clamp(2.8rem,7vw,5rem);margin:5px 0;color:#b32f62;letter-spacing:.01em}h1 a{color:inherit;text-decoration:none;cursor:pointer}h1 a:focus-visible{outline:2px solid #b32f62}header p{margin:0 0 22px;font-size:1.08rem}.game{background:#fff;border:2px solid #f1d6df;border-radius:24px;padding:20px;box-shadow:0 10px 28px #9b426018}.status{display:flex;justify-content:space-between;font-weight:bold;color:#8a4761;margin-bottom:12px}.layout{display:grid;grid-template-columns:minmax(140px,1fr) minmax(170px,1.4fr) minmax(140px,1fr);grid-template-rows:auto minmax(180px,1fr) auto;align-items:stretch;gap:14px;min-height:410px}.group{display:flex;gap:10px}.group.top{grid-column:1/4;grid-row:1;justify-content:center}.group.bottom{grid-column:1/4;grid-row:3;justify-content:center}.group.left{grid-column:1;grid-row:2;flex-direction:column}.group.right{grid-column:3;grid-row:2;flex-direction:column}.word{grid-column:2;grid-row:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#fff4f7;border:2px solid #f0c9d6;border-radius:18px;color:#a12758;overflow-wrap:anywhere;padding:16px 12px}.word-text{font-size:clamp(2rem,4vw,3.5rem);font-weight:bold;line-height:1.2}button{font:inherit;cursor:pointer;border:2px solid #d9a4b8;background:#fff9fb;color:#692940;border-radius:12px;padding:13px 9px;font-weight:bold;transition:background .15s}.group button{flex:1;min-height:54px}.group.left button,.group.right button{min-height:64px}button:hover:not(:disabled){background:#ffe5ed}button:focus-visible{outline:3px solid #aa3b67;outline-offset:2px}button:disabled{cursor:default;opacity:.62}button.correct{background:#d5f3df;border-color:#3c9861;color:#215d37;opacity:1}button.wrong{background:#ffe0e0;border-color:#d35c5c;color:#922f2f;opacity:1}.next{background:#b32f62;color:white;border-color:#b32f62;margin:0 auto;min-width:150px}.next:hover:not(:disabled){background:#94244e}.subchoices{margin:15px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.subchoices[hidden]{display:none}.subchoices button{font-size:.9rem}.feedback{font-size:.91rem;font-weight:normal;color:#52283b;line-height:1.45;max-width:100%;overflow-wrap:anywhere}.feedback:empty{display:none}.feedback strong{color:#a12758}footer{margin-top:20px;font-size:.83rem;color:#8e6877}@media(max-width:700px){.layout{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto auto;min-height:0}.word{grid-column:1/3;grid-row:1;min-height:135px}.group.top,.group.bottom,.group.left,.group.right{grid-column:auto;grid-row:auto;flex-direction:column}.group.top{grid-column:1;grid-row:2}.group.right{grid-column:2;grid-row:2}.group.left{grid-column:1;grid-row:3}.group.bottom{grid-column:2;grid-row:3}.group button{font-size:.83rem;min-height:48px!important}.game{padding:12px}.app{padding:14px 9px}}
+/* Lisibilité prioritaire sur ordinateur : corrections et choix grammaticaux. */
+@media (min-width: 701px){
+  .app{max-width:1200px}
+  .game{padding:24px}
+  .layout{grid-template-columns:minmax(155px,1fr) minmax(270px,1.6fr) minmax(155px,1fr);gap:18px;min-height:440px}
+  .word{padding:22px 18px;gap:16px}
+  .feedback{font-size:1.05rem;line-height:1.65;max-width:52ch}
+  .subchoices{max-width:1000px;gap:10px}
+  .subchoices button{font-size:1rem;padding:12px 15px}
+  .group button{font-size:1.04rem}
+}
+
+/* Sous-catégories : contraste visuel distinct des catégories principales. */
+.subchoices button{background:#e9efff;border-color:#8199d1;color:#243f78}
+.subchoices button:hover:not(:disabled){background:#d5e2ff;border-color:#5879c2}
+.subchoices button:focus-visible{outline-color:#385ba9}
+
+/* Commandes de sortie papier et PDF. */
+.print-tools{margin:18px auto 0;text-align:center}
+#print-toggle{background:#fff4f7;border-color:#d9a4b8;padding:10px 20px}
+.print-options{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:12px}
+.print-options[hidden]{display:none}
+.print-options button{background:#e9efff;border-color:#8199d1;color:#243f78}
+.print-options button:hover{background:#d5e2ff}
+
+/* Liens d'impression discrets et couleur des informations de partie. */
+header .print-tools{margin:-12px auto 18px}
+.text-link,.print-options .text-link{font:inherit;font-size:.91rem;font-weight:normal;background:transparent;border:0;border-radius:0;color:#243f78;text-decoration:underline;text-underline-offset:3px;padding:4px 7px;min-height:0;cursor:pointer}
+.text-link:hover:not(:disabled),.print-options .text-link:hover:not(:disabled){background:transparent;color:#385ba9}
+.print-options{margin-top:4px;gap:16px}
+.result-print{margin-top:2px;font-size:.88rem}
+.result-print[hidden]{display:none}
+.status,.word,.word-text,.feedback,.feedback strong{color:#243f78}
+
+/* Bandeau : nom à gauche, partie centrée, score à droite. */
+.status{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;color:#243f78}
+.student-name{display:flex;align-items:center;gap:6px;justify-self:start;font-size:.92rem;min-width:0;white-space:nowrap}
+.student-name input{font:inherit;font-weight:normal;color:#243f78;border:1px solid #8199d1;border-radius:7px;background:#fff;padding:7px 8px;width:clamp(90px,15vw,190px);min-width:0}
+.student-name input:focus-visible{outline:2px solid #385ba9;outline-offset:2px}
+#progress{justify-self:center;white-space:nowrap}
+#score{justify-self:end;white-space:nowrap}
+.group button{color:#243f78}
+.next{background:#92546e;border-color:#92546e;color:#fff}
+.next:hover:not(:disabled){background:#7b425a;border-color:#7b425a}
+.subchoices button.correct{background:#d5f3df;border-color:#3c9861;color:#215d37;opacity:1}
+.subchoices button.wrong{background:#ffe0e0;border-color:#d35c5c;color:#922f2f;opacity:1}
+@media(max-width:700px){.status{gap:5px}.student-name{font-size:.75rem;gap:3px}.student-name input{width:clamp(60px,19vw,110px);padding:5px 4px;font-size:.75rem}#progress,#score{font-size:.8rem}}
+
+
+/* Palette 6 — Crème & pétrole. Les couleurs de validation restent vert/rouge. */
+:root{color:#285b60;background:#fffcf5}
+h1{color:#306f75}
+h1 a:focus-visible{outline-color:#306f75}
+.game{background:#fffefa;border-color:#e5d9c6;box-shadow:0 10px 28px #8b80651a}
+.word{background:#fff9eb;border-color:#d7bd91;color:#285b60}
+.word-text,.feedback,.feedback strong,.status{color:#285b60}
+button{background:#fff1d8;border-color:#d7bd91;color:#285b60}
+.group button{background:#fff1d8;border-color:#d7bd91;color:#285b60}
+.group button:hover:not(:disabled){background:#f9e5c1}
+button:focus-visible{outline-color:#306f75}
+.subchoices button{background:#dcefed;border-color:#86b4af;color:#285b60}
+.subchoices button:hover:not(:disabled){background:#c8e3df;border-color:#679e99}
+.subchoices button:focus-visible{outline-color:#306f75}
+.next{background:#306f75;border-color:#306f75;color:#fff}
+.next:hover:not(:disabled){background:#285b60;border-color:#285b60}
+.student-name input{color:#285b60;border-color:#86b4af}
+.student-name input:focus-visible{outline-color:#306f75}
+.text-link,.print-options .text-link{color:#285b60}
+.text-link:hover:not(:disabled),.print-options .text-link:hover:not(:disabled){color:#306f75}
+.print-options button{background:transparent;border:0;color:#285b60}
+footer{color:#647a77}
+button.correct,.subchoices button.correct{background:#d5f3df;border-color:#3c9861;color:#215d37}
+button.wrong,.subchoices button.wrong{background:#ffe0e0;border-color:#d35c5c;color:#922f2f}
+
+/* Lien d'impression du bandeau : aucun fond hérité de l'ancien thème rose. */
+#print-toggle{background:transparent;border:0;color:#285b60;padding:4px 7px;border-radius:0}
+#print-toggle:hover:not(:disabled){background:transparent;color:#306f75}
+
+.identity{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-bottom:20px}.identity select,.print-options select{font:inherit;color:inherit;padding:5px;border:1px solid #86b4af;border-radius:6px;background:white}.word-text{font-size:clamp(1.15rem,2.2vw,1.65rem);line-height:1.55}.word-text u{text-underline-offset:4px;text-decoration-thickness:2px}.layout{grid-template-columns:minmax(145px,1fr) minmax(0,2.6fr) minmax(145px,1fr);grid-template-rows:auto 1fr;min-height:0}.group.left button,.group.right button{min-height:48px}.group button.correct{background:#d5f3df;color:#215d37;border-color:#3c9861}.group button.wrong{background:#ffe0e0;color:#922f2f;border-color:#d35c5c}[hidden]{display:none!important}@media(max-width:700px){.layout{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.word{grid-column:1/3;grid-row:1}.group.top{grid-column:1/3;grid-row:2;flex-direction:row}.group.left{grid-column:1;grid-row:3}.group.right{grid-column:2;grid-row:3}}
