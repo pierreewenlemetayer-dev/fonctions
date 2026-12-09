@@ -1764,226 +1764,226 @@
     "source": "5e-08"
   },
   {
-    "phrase": "●​ Les fleurs qui fanaient restaient au soleil.",
-    "debut": 3,
-    "fin": 26,
+    "phrase": "Les fleurs qui fanaient restaient au soleil.",
+    "debut": 0,
+    "fin": 23,
     "fonction": "Sujet",
     "source": "5e-09"
   },
   {
-    "phrase": "●​ Les fleurs qui fanaient restaient au soleil.",
-    "debut": 37,
-    "fin": 46,
-    "fonction": "CCL",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
-    "debut": 12,
-    "fin": 15,
-    "fonction": "COD",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
-    "debut": 36,
-    "fin": 38,
-    "fonction": "COI",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
-    "debut": 55,
-    "fin": 64,
-    "fonction": "CCL",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ J’ai vu tous les films qui sont recommandés par l’académie.",
-    "debut": 11,
-    "fin": 61,
-    "fonction": "COD",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Les problèmes, elles les évitent quand c’est possible.",
-    "debut": 24,
-    "fin": 27,
-    "fonction": "COD",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Les problèmes, elles les évitent quand c’est possible.",
-    "debut": 36,
-    "fin": 56,
-    "fonction": "CCT",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
-    "debut": 30,
-    "fin": 41,
-    "fonction": "COD",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
-    "debut": 43,
-    "fin": 48,
-    "fonction": "Sujet",
-    "source": "5e-09"
-  },
-  {
-    "phrase": "●​ Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
-    "debut": 23,
-    "fin": 49,
-    "fonction": "COD",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
-    "debut": 59,
-    "fin": 75,
-    "fonction": "Attribut du sujet",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Ils mettaient la table. Les plats étaient délicieux.",
-    "debut": 17,
-    "fin": 25,
-    "fonction": "COD",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Ils mettaient la table. Les plats étaient délicieux.",
-    "debut": 45,
-    "fin": 54,
-    "fonction": "Attribut du sujet",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
-    "debut": 13,
-    "fin": 17,
-    "fonction": "COD",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
-    "debut": 49,
-    "fin": 59,
-    "fonction": "COI",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
-    "debut": 60,
-    "fin": 74,
-    "fonction": "CCT",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Tous les jours sont les mêmes. Il pleut des cordes.",
-    "debut": 3,
-    "fin": 17,
-    "fonction": "Sujet",
-    "source": "5e-10"
-  },
-  {
-    "phrase": "●​ Tous les jours sont les mêmes. Il pleut des cordes.",
+    "phrase": "Les fleurs qui fanaient restaient au soleil.",
     "debut": 34,
-    "fin": 36,
-    "fonction": "Sujet",
-    "source": "5e-10"
+    "fin": 43,
+    "fonction": "CCL",
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
-    "debut": 15,
-    "fin": 51,
+    "phrase": "Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 9,
+    "fin": 12,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 33,
+    "fin": 35,
     "fonction": "COI",
-    "source": "5e-10"
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
-    "debut": 59,
-    "fin": 66,
-    "fonction": "Attribut du sujet",
-    "source": "5e-10"
+    "phrase": "Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 52,
+    "fin": 61,
+    "fonction": "CCL",
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ L’année dernière, il s’est abonné à cette chaîne.",
-    "debut": 3,
-    "fin": 19,
+    "phrase": "J’ai vu tous les films qui sont recommandés par l’académie.",
+    "debut": 8,
+    "fin": 58,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "Les problèmes, elles les évitent quand c’est possible.",
+    "debut": 21,
+    "fin": 24,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "Les problèmes, elles les évitent quand c’est possible.",
+    "debut": 33,
+    "fin": 53,
     "fonction": "CCT",
-    "source": "5e-11"
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ L’année dernière, il s’est abonné à cette chaîne.",
-    "debut": 37,
-    "fin": 51,
-    "fonction": "COI",
-    "source": "5e-11"
-  },
-  {
-    "phrase": "●​ J’ai entendu la nouvelle. C’est formidable !",
-    "debut": 16,
-    "fin": 27,
+    "phrase": "Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
+    "debut": 27,
+    "fin": 38,
     "fonction": "COD",
-    "source": "5e-11"
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ J’ai entendu la nouvelle. C’est formidable !",
-    "debut": 35,
+    "phrase": "Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
+    "debut": 40,
     "fin": 45,
-    "fonction": "Attribut du sujet",
-    "source": "5e-11"
-  },
-  {
-    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
-    "debut": 12,
-    "fin": 29,
-    "fonction": "COD",
-    "source": "5e-11"
-  },
-  {
-    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
-    "debut": 31,
-    "fin": 44,
     "fonction": "Sujet",
-    "source": "5e-11"
+    "source": "5e-09"
   },
   {
-    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
-    "debut": 55,
+    "phrase": "Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
+    "debut": 20,
+    "fin": 46,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
+    "debut": 56,
+    "fin": 72,
+    "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Ils mettaient la table. Les plats étaient délicieux.",
+    "debut": 14,
+    "fin": 22,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Ils mettaient la table. Les plats étaient délicieux.",
+    "debut": 42,
+    "fin": 51,
+    "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 10,
+    "fin": 14,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 46,
+    "fin": 56,
+    "fonction": "COI",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 57,
+    "fin": 71,
+    "fonction": "CCT",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Tous les jours sont les mêmes. Il pleut des cordes.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "Sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Tous les jours sont les mêmes. Il pleut des cordes.",
+    "debut": 31,
+    "fin": 33,
+    "fonction": "Sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
+    "debut": 12,
+    "fin": 48,
+    "fonction": "COI",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
+    "debut": 56,
     "fin": 63,
     "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "L’année dernière, il s’est abonné à cette chaîne.",
+    "debut": 0,
+    "fin": 16,
+    "fonction": "CCT",
     "source": "5e-11"
   },
   {
-    "phrase": "●​ Le complément de lieu n’est pas toujours en début de phrase.",
-    "debut": 3,
+    "phrase": "L’année dernière, il s’est abonné à cette chaîne.",
+    "debut": 34,
+    "fin": 48,
+    "fonction": "COI",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "J’ai entendu la nouvelle. C’est formidable !",
+    "debut": 13,
     "fin": 24,
+    "fonction": "COD",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "J’ai entendu la nouvelle. C’est formidable !",
+    "debut": 32,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 9,
+    "fin": 26,
+    "fonction": "COD",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 28,
+    "fin": 41,
     "fonction": "Sujet",
     "source": "5e-11"
   },
   {
-    "phrase": "●​ Le complément de lieu n’est pas toujours en début de phrase.",
-    "debut": 44,
-    "fin": 62,
+    "phrase": "Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 52,
+    "fin": 60,
+    "fonction": "Attribut du sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "Le complément de lieu n’est pas toujours en début de phrase.",
+    "debut": 0,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "Le complément de lieu n’est pas toujours en début de phrase.",
+    "debut": 41,
+    "fin": 59,
     "fonction": "CCL",
     "source": "5e-11"
   },
   {
-    "phrase": "●​ Cette excellente nouvelle arrivait au meilleur moment.",
-    "debut": 9,
-    "fin": 19,
+    "phrase": "Cette excellente nouvelle arrivait au meilleur moment.",
+    "debut": 6,
+    "fin": 16,
     "fonction": "Épithète",
     "source": "5e-11"
   },
   {
-    "phrase": "●​ Cette excellente nouvelle arrivait au meilleur moment.",
-    "debut": 38,
-    "fin": 56,
+    "phrase": "Cette excellente nouvelle arrivait au meilleur moment.",
+    "debut": 35,
+    "fin": 53,
     "fonction": "CCT",
     "source": "5e-11"
   },
