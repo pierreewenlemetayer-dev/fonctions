@@ -80,3 +80,8 @@ button.wrong,.subchoices button.wrong{background:#ffe0e0;border-color:#d35c5c;co
 .identity{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-bottom:20px}.identity select,.print-options select{font:inherit;color:inherit;padding:5px;border:1px solid #91a6c0;border-radius:6px;background:white}.word-text{font-size:clamp(1.15rem,2.2vw,1.65rem);line-height:1.55}.word-text u{text-underline-offset:4px;text-decoration-thickness:2px}.layout{grid-template-columns:minmax(145px,1fr) minmax(0,2.6fr) minmax(145px,1fr);grid-template-rows:auto 1fr;min-height:0}.group.left button,.group.right button{min-height:48px}.group button.correct{background:#d5f3df;color:#215d37;border-color:#3c9861}.group button.wrong{background:#ffe0e0;color:#922f2f;border-color:#d35c5c}[hidden]{display:none!important}@media(max-width:700px){.layout{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.word{grid-column:1/3;grid-row:1}.group.top{grid-column:1/3;grid-row:2;flex-direction:row}.group.left{grid-column:1;grid-row:3}.group.right{grid-column:2;grid-row:3}}
 /* Contraste des commandes et conservation des couleurs de correction. */
 button:hover:not(:disabled){background:#e2b452}.next:hover:not(:disabled){background:#182c44;border-color:#182c44}.word{border-color:#91a6c0}
+
+/* Rapprocher les paramètres du lien d’impression. */
+header .print-tools{margin-bottom:0}
+/* Centrage du libellé sur plusieurs lignes. */
+.group button[data-class="Complément de l’adjectif"]{display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2;padding-block:6px}
