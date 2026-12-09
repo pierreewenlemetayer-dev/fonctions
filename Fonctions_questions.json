@@ -1,0 +1,3670 @@
+[
+  {
+    "phrase": "La nuit, tous les chats sont gris. Surtout le chat de mon voisin.",
+    "debut": 29,
+    "fin": 33,
+    "fonction": "Attribut du sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "La nuit, tous les chats sont gris. Surtout le chat de mon voisin.",
+    "debut": 51,
+    "fin": 64,
+    "fonction": "CdN",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Au lever du jour, j’aime me promener dans les rues de ma ville.",
+    "debut": 0,
+    "fin": 16,
+    "fonction": "CCT",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Au lever du jour, j’aime me promener dans les rues de ma ville.",
+    "debut": 51,
+    "fin": 62,
+    "fonction": "CdN",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Tu dis qu’il acceptera ta proposition ? Cela me paraît improbable.",
+    "debut": 23,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Tu dis qu’il acceptera ta proposition ? Cela me paraît improbable.",
+    "debut": 55,
+    "fin": 65,
+    "fonction": "Attribut du sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Il renonce aux avantages que lui apportait son travail.",
+    "debut": 11,
+    "fin": 24,
+    "fonction": "COI",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Il renonce aux avantages que lui apportait son travail.",
+    "debut": 43,
+    "fin": 54,
+    "fonction": "Sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Quand je pense à tout ce que j’ai manqué à cause de ça !",
+    "debut": 15,
+    "fin": 40,
+    "fonction": "COI",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "J’ai gagné les doigts dans le nez.",
+    "debut": 11,
+    "fin": 33,
+    "fonction": "CCM",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Tu es absolument répugnant.",
+    "debut": 6,
+    "fin": 26,
+    "fonction": "Attribut du sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Les choux à la crème, c’est délicieux.",
+    "debut": 10,
+    "fin": 20,
+    "fonction": "CdN",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Les choux à la crème, c’est délicieux.",
+    "debut": 28,
+    "fin": 37,
+    "fonction": "Attribut du sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Longuement, il regarda le tableau comme s’il pouvait en décrypter les secrets.",
+    "debut": 23,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Longuement, il regarda le tableau comme s’il pouvait en décrypter les secrets.",
+    "debut": 66,
+    "fin": 77,
+    "fonction": "COD",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Je n’ai rien compris à cette histoire. Elle est ahurissante.",
+    "debut": 21,
+    "fin": 37,
+    "fonction": "COI",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Je n’ai rien compris à cette histoire. Elle est ahurissante.",
+    "debut": 48,
+    "fin": 59,
+    "fonction": "Attribut du sujet",
+    "source": "6e-01"
+  },
+  {
+    "phrase": "Sa mère et sa sœur donnent un conseil à Albert.",
+    "debut": 0,
+    "fin": 18,
+    "fonction": "Sujet",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "Sa mère et sa sœur donnent un conseil à Albert.",
+    "debut": 27,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "En janvier, elles envoient une carte à leur frère.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "CCT",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "En janvier, elles envoient une carte à leur frère.",
+    "debut": 37,
+    "fin": 49,
+    "fonction": "COI",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "Dans la forêt, les feuilles rouges des arbres sont magnifiques.",
+    "debut": 0,
+    "fin": 13,
+    "fonction": "CCL",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "Dans la forêt, les feuilles rouges des arbres sont magnifiques.",
+    "debut": 28,
+    "fin": 34,
+    "fonction": "Épithète",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "Dans la forêt, les feuilles rouges des arbres sont magnifiques.",
+    "debut": 51,
+    "fin": 62,
+    "fonction": "Attribut du sujet",
+    "source": "6e-02"
+  },
+  {
+    "phrase": "Tous les jours, les enfants lisent le journal.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "CCT",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Tous les jours, les enfants lisent le journal.",
+    "debut": 16,
+    "fin": 27,
+    "fonction": "Sujet",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Tous les jours, les enfants lisent le journal.",
+    "debut": 35,
+    "fin": 45,
+    "fonction": "COD",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Au bord de la mer, les châteaux de sable ne durent pas longtemps.",
+    "debut": 0,
+    "fin": 17,
+    "fonction": "CCL",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Au bord de la mer, les châteaux de sable ne durent pas longtemps.",
+    "debut": 32,
+    "fin": 40,
+    "fonction": "CdN",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Au bord de la mer, les châteaux de sable ne durent pas longtemps.",
+    "debut": 55,
+    "fin": 64,
+    "fonction": "CCT",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Paula chante une berceuse à son bébé. Cette chanson douce est rassurante.",
+    "debut": 26,
+    "fin": 36,
+    "fonction": "COI",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Paula chante une berceuse à son bébé. Cette chanson douce est rassurante.",
+    "debut": 52,
+    "fin": 57,
+    "fonction": "Épithète",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Paula chante une berceuse à son bébé. Cette chanson douce est rassurante.",
+    "debut": 62,
+    "fin": 72,
+    "fonction": "Attribut du sujet",
+    "source": "6e-03"
+  },
+  {
+    "phrase": "Le lundi, le chef fait des lasagnes.",
+    "debut": 0,
+    "fin": 8,
+    "fonction": "CCT",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Le lundi, le chef fait des lasagnes.",
+    "debut": 10,
+    "fin": 17,
+    "fonction": "Sujet",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Le lundi, le chef fait des lasagnes.",
+    "debut": 23,
+    "fin": 35,
+    "fonction": "COD",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "En été, l’ombre de l’olivier rafraîchit le jardin.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "CCT",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "En été, l’ombre de l’olivier rafraîchit le jardin.",
+    "debut": 16,
+    "fin": 28,
+    "fonction": "CdN",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "En été, l’ombre de l’olivier rafraîchit le jardin.",
+    "debut": 40,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Paula donne un conseil à André. Cette idée si brillante n’était pas si brillante.",
+    "debut": 0,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Paula donne un conseil à André. Cette idée si brillante n’était pas si brillante.",
+    "debut": 23,
+    "fin": 30,
+    "fonction": "COI",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Paula donne un conseil à André. Cette idée si brillante n’était pas si brillante.",
+    "debut": 43,
+    "fin": 55,
+    "fonction": "Épithète",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Paula donne un conseil à André. Cette idée si brillante n’était pas si brillante.",
+    "debut": 68,
+    "fin": 80,
+    "fonction": "Attribut du sujet",
+    "source": "6e-04"
+  },
+  {
+    "phrase": "Elsa, Anna, et Vaiana fêtent Noël.",
+    "debut": 0,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Elsa, Anna, et Vaiana fêtent Noël.",
+    "debut": 29,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Pendant les vacances, elles reçoivent chacune un paquet.",
+    "debut": 0,
+    "fin": 20,
+    "fonction": "CCT",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Pendant les vacances, elles reçoivent chacune un paquet.",
+    "debut": 46,
+    "fin": 55,
+    "fonction": "COD",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Les petits paquets sont superbes. Elles les offrent à leurs grands-parents.",
+    "debut": 4,
+    "fin": 10,
+    "fonction": "Épithète",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Les petits paquets sont superbes. Elles les offrent à leurs grands-parents.",
+    "debut": 24,
+    "fin": 32,
+    "fonction": "Attribut du sujet",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Les petits paquets sont superbes. Elles les offrent à leurs grands-parents.",
+    "debut": 52,
+    "fin": 74,
+    "fonction": "COI",
+    "source": "6e-06"
+  },
+  {
+    "phrase": "Les grands-parents chérissent les moments en famille.",
+    "debut": 0,
+    "fin": 18,
+    "fonction": "Sujet",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Les grands-parents chérissent les moments en famille.",
+    "debut": 30,
+    "fin": 52,
+    "fonction": "COD",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Les fleurs, jaunes, rouges et bleues, illuminent le champ.",
+    "debut": 30,
+    "fin": 36,
+    "fonction": "Épithète",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Les fleurs, jaunes, rouges et bleues, illuminent le champ.",
+    "debut": 49,
+    "fin": 57,
+    "fonction": "COD",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Personne ne voulait accepter cette situation.",
+    "debut": 0,
+    "fin": 8,
+    "fonction": "Sujet",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Personne ne voulait accepter cette situation.",
+    "debut": 29,
+    "fin": 44,
+    "fonction": "COD",
+    "source": "6e-08"
+  },
+  {
+    "phrase": "Partout, les enfants courent à toute allure.",
+    "debut": 0,
+    "fin": 7,
+    "fonction": "CCL",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "Partout, les enfants courent à toute allure.",
+    "debut": 9,
+    "fin": 20,
+    "fonction": "Sujet",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "Partout, les enfants courent à toute allure.",
+    "debut": 29,
+    "fin": 43,
+    "fonction": "CCM",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "En automne, les bottes de caoutchouc gardent les pieds au sec.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "CCT",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "En automne, les bottes de caoutchouc gardent les pieds au sec.",
+    "debut": 23,
+    "fin": 36,
+    "fonction": "CdN",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "En automne, les bottes de caoutchouc gardent les pieds au sec.",
+    "debut": 45,
+    "fin": 54,
+    "fonction": "COD",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "Claire chante une chanson à son fils.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "Sujet",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "Claire chante une chanson à son fils.",
+    "debut": 14,
+    "fin": 25,
+    "fonction": "COD",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "Claire chante une chanson à son fils.",
+    "debut": 26,
+    "fin": 36,
+    "fonction": "COI",
+    "source": "6e-09"
+  },
+  {
+    "phrase": "À quelle heure arrivent les invités ? Ils prennent le train ?",
+    "debut": 24,
+    "fin": 35,
+    "fonction": "Sujet",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "À quelle heure arrivent les invités ? Ils prennent le train ?",
+    "debut": 51,
+    "fin": 59,
+    "fonction": "COD",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Au bord de la mer, la vie est plus belle.",
+    "debut": 0,
+    "fin": 17,
+    "fonction": "CCL",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Au bord de la mer, la vie est plus belle.",
+    "debut": 30,
+    "fin": 40,
+    "fonction": "Attribut du sujet",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Les bateaux à voile, au loin, vont à Alger.",
+    "debut": 12,
+    "fin": 19,
+    "fonction": "CdN",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Les bateaux à voile, au loin, vont à Alger.",
+    "debut": 21,
+    "fin": 28,
+    "fonction": "CCL",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Les bateaux à voile, au loin, vont à Alger.",
+    "debut": 35,
+    "fin": 42,
+    "fonction": "CCL",
+    "source": "6e-10"
+  },
+  {
+    "phrase": "Elle a accepté mes excuses sans rien ajouter.",
+    "debut": 15,
+    "fin": 26,
+    "fonction": "COD",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Elle a accepté mes excuses sans rien ajouter.",
+    "debut": 27,
+    "fin": 44,
+    "fonction": "CCM",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tous les jours, c’est la même chose : il téléphone à Paul à midi.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "CCT",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tous les jours, c’est la même chose : il téléphone à Paul à midi.",
+    "debut": 22,
+    "fin": 35,
+    "fonction": "Attribut du sujet",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tous les jours, c’est la même chose : il téléphone à Paul à midi.",
+    "debut": 51,
+    "fin": 57,
+    "fonction": "COI",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tous les jours, c’est la même chose : il téléphone à Paul à midi.",
+    "debut": 58,
+    "fin": 64,
+    "fonction": "CCT",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tu ne pourras faire cela qu’une seule fois.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Tu ne pourras faire cela qu’une seule fois.",
+    "debut": 20,
+    "fin": 24,
+    "fonction": "COD",
+    "source": "6e-11"
+  },
+  {
+    "phrase": "Hier, elle a rejeté toutes mes explications.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "CCT",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "Hier, elle a rejeté toutes mes explications.",
+    "debut": 20,
+    "fin": 43,
+    "fonction": "COD",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "J’ai essayé ce nouveau logiciel de graphisme.",
+    "debut": 12,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "J’ai essayé ce nouveau logiciel de graphisme.",
+    "debut": 32,
+    "fin": 44,
+    "fonction": "CdN",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "Quand elles sont mûres, les fraises sont délicieuses.",
+    "debut": 17,
+    "fin": 22,
+    "fonction": "Attribut du sujet",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "Quand elles sont mûres, les fraises sont délicieuses.",
+    "debut": 41,
+    "fin": 52,
+    "fonction": "Attribut du sujet",
+    "source": "6e-12"
+  },
+  {
+    "phrase": "Tous les jours, c’est pareil, mes amis s’en vont précipitamment.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "CCT",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Tous les jours, c’est pareil, mes amis s’en vont précipitamment.",
+    "debut": 30,
+    "fin": 38,
+    "fonction": "Sujet",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Tous les jours, c’est pareil, mes amis s’en vont précipitamment.",
+    "debut": 49,
+    "fin": 63,
+    "fonction": "CCM",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Un chapeau de paille sur la tête, je me protège du soleil.",
+    "debut": 11,
+    "fin": 20,
+    "fonction": "CdN",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Un chapeau de paille sur la tête, je me protège du soleil.",
+    "debut": 48,
+    "fin": 57,
+    "fonction": "COI",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Cet enfant est génial, c’est un petit surdoué, précoce, et gentil en plus !",
+    "debut": 15,
+    "fin": 21,
+    "fonction": "Attribut du sujet",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Cet enfant est génial, c’est un petit surdoué, précoce, et gentil en plus !",
+    "debut": 32,
+    "fin": 37,
+    "fonction": "Épithète",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Cet enfant est génial, c’est un petit surdoué, précoce, et gentil en plus !",
+    "debut": 47,
+    "fin": 54,
+    "fonction": "Épithète",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Cet enfant est génial, c’est un petit surdoué, précoce, et gentil en plus !",
+    "debut": 59,
+    "fin": 65,
+    "fonction": "Épithète",
+    "source": "6e-13"
+  },
+  {
+    "phrase": "Toutes les nuits, c’est pareil, mes voisins font la fête.",
+    "debut": 0,
+    "fin": 16,
+    "fonction": "CCT",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Toutes les nuits, c’est pareil, mes voisins font la fête.",
+    "debut": 32,
+    "fin": 43,
+    "fonction": "Sujet",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Toutes les nuits, c’est pareil, mes voisins font la fête.",
+    "debut": 49,
+    "fin": 56,
+    "fonction": "COD",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Des bottes en caoutchouc aux pieds, je pêche les crabes.",
+    "debut": 11,
+    "fin": 24,
+    "fonction": "CdN",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Des bottes en caoutchouc aux pieds, je pêche les crabes.",
+    "debut": 45,
+    "fin": 55,
+    "fonction": "COD",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Cette situation est ennuyeuse. Je n’avais pas pensé à cette éventualité.",
+    "debut": 20,
+    "fin": 29,
+    "fonction": "Attribut du sujet",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Cette situation est ennuyeuse. Je n’avais pas pensé à cette éventualité.",
+    "debut": 52,
+    "fin": 71,
+    "fonction": "COI",
+    "source": "6e-14"
+  },
+  {
+    "phrase": "Le jardin public a rouvert depuis une semaine.",
+    "debut": 10,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "Le jardin public a rouvert depuis une semaine.",
+    "debut": 27,
+    "fin": 45,
+    "fonction": "CCT",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "Un pull en laine sur le dos, je sors dans le froid de l’hiver.",
+    "debut": 8,
+    "fin": 16,
+    "fonction": "CdN",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "Un pull en laine sur le dos, je sors dans le froid de l’hiver.",
+    "debut": 37,
+    "fin": 50,
+    "fonction": "CCL",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "Un pull en laine sur le dos, je sors dans le froid de l’hiver.",
+    "debut": 51,
+    "fin": 61,
+    "fonction": "CdN",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "J’ai donné les clefs à mon cousin pour qu’il puisse entrer quand il veut.",
+    "debut": 11,
+    "fin": 20,
+    "fonction": "COD",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "J’ai donné les clefs à mon cousin pour qu’il puisse entrer quand il veut.",
+    "debut": 21,
+    "fin": 33,
+    "fonction": "COI",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "J’ai donné les clefs à mon cousin pour qu’il puisse entrer quand il veut.",
+    "debut": 59,
+    "fin": 72,
+    "fonction": "CCT",
+    "source": "6e-15"
+  },
+  {
+    "phrase": "La fermeture des magasins se fera à 18h.",
+    "debut": 13,
+    "fin": 25,
+    "fonction": "CdN",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "La fermeture des magasins se fera à 18h.",
+    "debut": 34,
+    "fin": 39,
+    "fonction": "CCT",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il m’a souhaité un bon rétablissement et un joyeux anniversaire.",
+    "debut": 16,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il m’a souhaité un bon rétablissement et un joyeux anniversaire.",
+    "debut": 44,
+    "fin": 50,
+    "fonction": "Épithète",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Elle a envoyé des fleurs à sa mère.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Elle a envoyé des fleurs à sa mère.",
+    "debut": 25,
+    "fin": 34,
+    "fonction": "COI",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il faut une clé pour ouvrir. Je n’ai pas cette clé.",
+    "debut": 8,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il faut une clé pour ouvrir. Je n’ai pas cette clé.",
+    "debut": 41,
+    "fin": 50,
+    "fonction": "COD",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il a essuyé la table avec une éponge. Il le fait tous les jours.",
+    "debut": 12,
+    "fin": 20,
+    "fonction": "COD",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "Il a essuyé la table avec une éponge. Il le fait tous les jours.",
+    "debut": 49,
+    "fin": 63,
+    "fonction": "CCT",
+    "source": "6e-16"
+  },
+  {
+    "phrase": "La faute de cette employée est inexcusable.",
+    "debut": 9,
+    "fin": 26,
+    "fonction": "CdN",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "La faute de cette employée est inexcusable.",
+    "debut": 31,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Les chefs d’État montent dans l’avion.",
+    "debut": 10,
+    "fin": 16,
+    "fonction": "CdN",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Les chefs d’État montent dans l’avion.",
+    "debut": 25,
+    "fin": 37,
+    "fonction": "CCL",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Il invita les deux filles mais elles se méfièrent de lui.",
+    "debut": 10,
+    "fin": 25,
+    "fonction": "COD",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Il invita les deux filles mais elles se méfièrent de lui.",
+    "debut": 50,
+    "fin": 56,
+    "fonction": "COI",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Tout le monde n’aima pas cette soirée.",
+    "debut": 0,
+    "fin": 13,
+    "fonction": "Sujet",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Tout le monde n’aima pas cette soirée.",
+    "debut": 25,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Lorsque le jour se leva, nous approchâmes les oiseaux.",
+    "debut": 0,
+    "fin": 23,
+    "fonction": "CCT",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Lorsque le jour se leva, nous approchâmes les oiseaux.",
+    "debut": 42,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "6e-17"
+  },
+  {
+    "phrase": "Les enfants des voisins ont cueilli toutes les fleurs.",
+    "debut": 12,
+    "fin": 23,
+    "fonction": "CdN",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Les enfants des voisins ont cueilli toutes les fleurs.",
+    "debut": 36,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Les touristes chinois ont vu de belles statues à Rome.",
+    "debut": 0,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Les touristes chinois ont vu de belles statues à Rome.",
+    "debut": 47,
+    "fin": 53,
+    "fonction": "CCL",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Il a rencontré une vieille dame pendant ses vacances.",
+    "debut": 15,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Il a rencontré une vieille dame pendant ses vacances.",
+    "debut": 32,
+    "fin": 52,
+    "fonction": "CCT",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Ses fautes sont graves.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "Sujet",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Ses fautes sont graves.",
+    "debut": 16,
+    "fin": 22,
+    "fonction": "Attribut du sujet",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Demain vous pourrez lire l'article que je publie.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "CCT",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Demain vous pourrez lire l'article que je publie.",
+    "debut": 25,
+    "fin": 48,
+    "fonction": "COD",
+    "source": "6e-18"
+  },
+  {
+    "phrase": "Où as-tu mis la lettre ?",
+    "debut": 6,
+    "fin": 8,
+    "fonction": "Sujet",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Où as-tu mis la lettre ?",
+    "debut": 13,
+    "fin": 22,
+    "fonction": "COD",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Des éléments nouveaux se produisent depuis quelque temps.",
+    "debut": 13,
+    "fin": 21,
+    "fonction": "Épithète",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Des éléments nouveaux se produisent depuis quelque temps.",
+    "debut": 36,
+    "fin": 56,
+    "fonction": "CCT",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Un bruit bizarre réveille les garçons.",
+    "debut": 9,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Un bruit bizarre réveille les garçons.",
+    "debut": 26,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Les garçons n’aperçoivent rien.",
+    "debut": 0,
+    "fin": 11,
+    "fonction": "Sujet",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Les garçons n’aperçoivent rien.",
+    "debut": 26,
+    "fin": 30,
+    "fonction": "COD",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Le fermier laboure ses champs.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "Sujet",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Le fermier laboure ses champs.",
+    "debut": 19,
+    "fin": 29,
+    "fonction": "COD",
+    "source": "6e-19"
+  },
+  {
+    "phrase": "Elle a cherché mes cartes postales. Elles étaient dans le tiroir.",
+    "debut": 15,
+    "fin": 34,
+    "fonction": "COD",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Elle a cherché mes cartes postales. Elles étaient dans le tiroir.",
+    "debut": 50,
+    "fin": 64,
+    "fonction": "CCL",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Il apporte un pain au chocolat  à son fils  à la sortie de l’école.",
+    "debut": 11,
+    "fin": 30,
+    "fonction": "COD",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Il apporte un pain au chocolat  à son fils  à la sortie de l’école.",
+    "debut": 32,
+    "fin": 42,
+    "fonction": "COI",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Il apporte un pain au chocolat  à son fils  à la sortie de l’école.",
+    "debut": 44,
+    "fin": 66,
+    "fonction": "CCL",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "À Berlin, je n’ai pas beaucoup parlé à Estelle.",
+    "debut": 0,
+    "fin": 8,
+    "fonction": "CCL",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "À Berlin, je n’ai pas beaucoup parlé à Estelle.",
+    "debut": 37,
+    "fin": 46,
+    "fonction": "COI",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Tu as pris tes cravates ? Non, j’ai laissé la cravate bleue.",
+    "debut": 11,
+    "fin": 23,
+    "fonction": "COD",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Tu as pris tes cravates ? Non, j’ai laissé la cravate bleue.",
+    "debut": 54,
+    "fin": 59,
+    "fonction": "Épithète",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Elle n’a pas répondu à mes questions. Elle est intrigante.",
+    "debut": 21,
+    "fin": 36,
+    "fonction": "COI",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Elle n’a pas répondu à mes questions. Elle est intrigante.",
+    "debut": 47,
+    "fin": 57,
+    "fonction": "Attribut du sujet",
+    "source": "6e-20"
+  },
+  {
+    "phrase": "Elle se souvient de ses vacances en Belgique avec plaisir.",
+    "debut": 17,
+    "fin": 44,
+    "fonction": "COI",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Elle se souvient de ses vacances en Belgique avec plaisir.",
+    "debut": 45,
+    "fin": 57,
+    "fonction": "CCM",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Je me rappelle les jours heureux, et je pense souvent à elle.",
+    "debut": 15,
+    "fin": 32,
+    "fonction": "COD",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Je me rappelle les jours heureux, et je pense souvent à elle.",
+    "debut": 54,
+    "fin": 60,
+    "fonction": "COI",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai vendu ma voiture. Cette voiture bleue était belle.",
+    "debut": 11,
+    "fin": 21,
+    "fonction": "COD",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai vendu ma voiture. Cette voiture bleue était belle.",
+    "debut": 37,
+    "fin": 42,
+    "fonction": "Épithète",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai vendu ma voiture. Cette voiture bleue était belle.",
+    "debut": 49,
+    "fin": 54,
+    "fonction": "Attribut du sujet",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai mesuré les arbres  du jardin plantés il y a vingt ans.",
+    "debut": 12,
+    "fin": 22,
+    "fonction": "COD",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai mesuré les arbres  du jardin plantés il y a vingt ans.",
+    "debut": 24,
+    "fin": 33,
+    "fonction": "CdN",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "J’ai mesuré les arbres  du jardin plantés il y a vingt ans.",
+    "debut": 42,
+    "fin": 58,
+    "fonction": "CCT",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Sans trop de difficultés, ils ont remporté le match.",
+    "debut": 0,
+    "fin": 24,
+    "fonction": "CCM",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Sans trop de difficultés, ils ont remporté le match.",
+    "debut": 43,
+    "fin": 51,
+    "fonction": "COD",
+    "source": "6e-21"
+  },
+  {
+    "phrase": "Nous offrons des fleurs à nos parents chaque année.",
+    "debut": 24,
+    "fin": 37,
+    "fonction": "COI",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Nous offrons des fleurs à nos parents chaque année.",
+    "debut": 38,
+    "fin": 50,
+    "fonction": "CCT",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Tu ne croiras jamais ce qui vient de m’arriver.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Tu ne croiras jamais ce qui vient de m’arriver.",
+    "debut": 21,
+    "fin": 46,
+    "fonction": "COD",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Un mur de briques est plus solide que le béton.",
+    "debut": 7,
+    "fin": 17,
+    "fonction": "CdN",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Un mur de briques est plus solide que le béton.",
+    "debut": 22,
+    "fin": 46,
+    "fonction": "Attribut du sujet",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Mange tes légumes, c’est bon pour la santé, crois-moi.",
+    "debut": 6,
+    "fin": 17,
+    "fonction": "COD",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Mange tes légumes, c’est bon pour la santé, crois-moi.",
+    "debut": 50,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Il a couru un cent-mètres en douze secondes. Belle performance !",
+    "debut": 11,
+    "fin": 25,
+    "fonction": "COD",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Il a couru un cent-mètres en douze secondes. Belle performance !",
+    "debut": 45,
+    "fin": 50,
+    "fonction": "Épithète",
+    "source": "6e-22"
+  },
+  {
+    "phrase": "Dans le parc, tout le monde court dans tous les sens.",
+    "debut": 0,
+    "fin": 12,
+    "fonction": "CCL",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "La cantatrice entame un air connu.",
+    "debut": 0,
+    "fin": 13,
+    "fonction": "Sujet",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "La cantatrice entame un air connu.",
+    "debut": 21,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Marianne est un symbole républicain important.",
+    "debut": 24,
+    "fin": 35,
+    "fonction": "Épithète",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Marianne est un symbole républicain important.",
+    "debut": 36,
+    "fin": 45,
+    "fonction": "Épithète",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Les crises de nerfs sont fréquentes chez lui.",
+    "debut": 11,
+    "fin": 19,
+    "fonction": "CdN",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Les crises de nerfs sont fréquentes chez lui.",
+    "debut": 36,
+    "fin": 44,
+    "fonction": "CCL",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Cette voiture appartient à ma mère depuis quelques années.",
+    "debut": 25,
+    "fin": 34,
+    "fonction": "COI",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Cette voiture appartient à ma mère depuis quelques années.",
+    "debut": 35,
+    "fin": 57,
+    "fonction": "CCT",
+    "source": "6e-23"
+  },
+  {
+    "phrase": "Il part à Monaco pendant les vacances.",
+    "debut": 8,
+    "fin": 16,
+    "fonction": "CCL",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Il part à Monaco pendant les vacances.",
+    "debut": 17,
+    "fin": 37,
+    "fonction": "CCT",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "La meilleure saison pour y aller, c’est l’été, ça tombe bien.",
+    "debut": 3,
+    "fin": 12,
+    "fonction": "Épithète",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "La meilleure saison pour y aller, c’est l’été, ça tombe bien.",
+    "debut": 47,
+    "fin": 49,
+    "fonction": "Sujet",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Mais la vie est très chère là-bas.",
+    "debut": 16,
+    "fin": 26,
+    "fonction": "Attribut du sujet",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Mais la vie est très chère là-bas.",
+    "debut": 27,
+    "fin": 33,
+    "fonction": "CCL",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Heureusement, il est riche !",
+    "debut": 21,
+    "fin": 26,
+    "fonction": "Attribut du sujet",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Il enverra une carte postale à sa famille.",
+    "debut": 11,
+    "fin": 28,
+    "fonction": "COD",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Il enverra une carte postale à sa famille.",
+    "debut": 29,
+    "fin": 41,
+    "fonction": "COI",
+    "source": "6e-24"
+  },
+  {
+    "phrase": "Il vend sa moto à son meilleur ami.",
+    "debut": 8,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Il vend sa moto à son meilleur ami.",
+    "debut": 16,
+    "fin": 34,
+    "fonction": "COI",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Sa moto est pourtant chère.",
+    "debut": 0,
+    "fin": 7,
+    "fonction": "Sujet",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Sa moto est pourtant chère.",
+    "debut": 21,
+    "fin": 26,
+    "fonction": "Attribut du sujet",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Sur sa moto, il se sent invincible.",
+    "debut": 0,
+    "fin": 11,
+    "fonction": "CCL",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Sur sa moto, il se sent invincible.",
+    "debut": 24,
+    "fin": 34,
+    "fonction": "Attribut du sujet",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Les pneus de sa moto sont usés depuis des mois.",
+    "debut": 10,
+    "fin": 20,
+    "fonction": "CdN",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Les pneus de sa moto sont usés depuis des mois.",
+    "debut": 31,
+    "fin": 46,
+    "fonction": "CCT",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Cela pose un risque important d’accident.",
+    "debut": 10,
+    "fin": 19,
+    "fonction": "COD",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Cela pose un risque important d’accident.",
+    "debut": 20,
+    "fin": 29,
+    "fonction": "Épithète",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "Cela pose un risque important d’accident.",
+    "debut": 30,
+    "fin": 40,
+    "fonction": "CdN",
+    "source": "6e-25"
+  },
+  {
+    "phrase": "J’appris bien vite à connaître cette fleur.",
+    "debut": 31,
+    "fin": 42,
+    "fonction": "COD",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Il y avait toujours eu, sur cette planète, des fleurs très simples.",
+    "debut": 24,
+    "fin": 41,
+    "fonction": "CCL",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Il y avait toujours eu, sur cette planète, des fleurs très simples.",
+    "debut": 54,
+    "fin": 66,
+    "fonction": "Épithète",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Elles apparaissaient un matin dans l’herbe.",
+    "debut": 21,
+    "fin": 29,
+    "fonction": "CCT",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Elles apparaissaient un matin dans l’herbe.",
+    "debut": 30,
+    "fin": 42,
+    "fonction": "CCL",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "La fleur de cette planète se préparait à être belle.",
+    "debut": 9,
+    "fin": 25,
+    "fonction": "CdN",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "La fleur de cette planète se préparait à être belle.",
+    "debut": 39,
+    "fin": 51,
+    "fonction": "COI",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Justement à l'heure du lever du soleil, elle s'était montrée.",
+    "debut": 20,
+    "fin": 28,
+    "fonction": "CdN",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "Justement à l'heure du lever du soleil, elle s'était montrée.",
+    "debut": 29,
+    "fin": 38,
+    "fonction": "CdN",
+    "source": "6e-26"
+  },
+  {
+    "phrase": "J’ai téléphoné à ma sœur pour lui dire ce que je pense.",
+    "debut": 15,
+    "fin": 24,
+    "fonction": "COI",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "J’ai téléphoné à ma sœur pour lui dire ce que je pense.",
+    "debut": 39,
+    "fin": 54,
+    "fonction": "COD",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Elle m’a répondu qu’elle n’y comprenait rien.",
+    "debut": 5,
+    "fin": 7,
+    "fonction": "COI",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Elle m’a répondu qu’elle n’y comprenait rien.",
+    "debut": 40,
+    "fin": 44,
+    "fonction": "COD",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Pourtant elle savait très bien ce que je voulais dire.",
+    "debut": 21,
+    "fin": 30,
+    "fonction": "CCM",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Pourtant elle savait très bien ce que je voulais dire.",
+    "debut": 31,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Toujours la même chose. Ma sœur se moque de moi.",
+    "debut": 12,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Toujours la même chose. Ma sœur se moque de moi.",
+    "debut": 24,
+    "fin": 31,
+    "fonction": "Sujet",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Toujours la même chose. Ma sœur se moque de moi.",
+    "debut": 41,
+    "fin": 47,
+    "fonction": "COI",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Je vais le dire à ma mère. C’est la conséquence de son mensonge.",
+    "debut": 16,
+    "fin": 25,
+    "fonction": "COI",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Je vais le dire à ma mère. C’est la conséquence de son mensonge.",
+    "debut": 48,
+    "fin": 63,
+    "fonction": "CdN",
+    "source": "6e-27"
+  },
+  {
+    "phrase": "Elle surprit son père la main dans le sac. Le père Noël n’existait donc pas!",
+    "debut": 13,
+    "fin": 21,
+    "fonction": "COD",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Elle surprit son père la main dans le sac. Le père Noël n’existait donc pas!",
+    "debut": 43,
+    "fin": 55,
+    "fonction": "Sujet",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Je m’occupe du jardin, pour que tout le monde profite du beau temps.",
+    "debut": 12,
+    "fin": 21,
+    "fonction": "COI",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Je m’occupe du jardin, pour que tout le monde profite du beau temps.",
+    "debut": 54,
+    "fin": 67,
+    "fonction": "COI",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Les arbres du jardin sont magnifiques.",
+    "debut": 11,
+    "fin": 20,
+    "fonction": "CdN",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Les arbres du jardin sont magnifiques.",
+    "debut": 26,
+    "fin": 37,
+    "fonction": "Attribut du sujet",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Il est parti dans le jardin à toute vitesse.",
+    "debut": 13,
+    "fin": 27,
+    "fonction": "CCL",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Il est parti dans le jardin à toute vitesse.",
+    "debut": 28,
+    "fin": 43,
+    "fonction": "CCM",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Attrape-moi si tu peux. Je suis trop rapide.",
+    "debut": 8,
+    "fin": 11,
+    "fonction": "COD",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Attrape-moi si tu peux. Je suis trop rapide.",
+    "debut": 32,
+    "fin": 43,
+    "fonction": "Attribut du sujet",
+    "source": "5e-07"
+  },
+  {
+    "phrase": "Je regrette d’avoir dit ça. C’était bête.",
+    "debut": 12,
+    "fin": 26,
+    "fonction": "COD",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Je regrette d’avoir dit ça. C’était bête.",
+    "debut": 36,
+    "fin": 40,
+    "fonction": "Attribut du sujet",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Je reçois tous les jours des cadeaux.",
+    "debut": 10,
+    "fin": 24,
+    "fonction": "CCT",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Je reçois tous les jours des cadeaux.",
+    "debut": 25,
+    "fin": 36,
+    "fonction": "COD",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Ce film formidable passait au cinéma hier.",
+    "debut": 8,
+    "fin": 18,
+    "fonction": "Épithète",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Ce film formidable passait au cinéma hier.",
+    "debut": 27,
+    "fin": 36,
+    "fonction": "CCL",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Les films de ce réalisateur sont incroyables.",
+    "debut": 10,
+    "fin": 27,
+    "fonction": "CdN",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Les films de ce réalisateur sont incroyables.",
+    "debut": 33,
+    "fin": 44,
+    "fonction": "Attribut du sujet",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Il ne faut pas suivre cette route, sinon on se perdra.",
+    "debut": 22,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "Il ne faut pas suivre cette route, sinon on se perdra.",
+    "debut": 41,
+    "fin": 43,
+    "fonction": "Sujet",
+    "source": "5e-08"
+  },
+  {
+    "phrase": "●​ Les fleurs qui fanaient restaient au soleil.",
+    "debut": 3,
+    "fin": 26,
+    "fonction": "Sujet",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les fleurs qui fanaient restaient au soleil.",
+    "debut": 37,
+    "fin": 46,
+    "fonction": "CCL",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 12,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 36,
+    "fin": 38,
+    "fonction": "COI",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les amis que j’aimais et dont je te parlais étaient au Brésil.",
+    "debut": 55,
+    "fin": 64,
+    "fonction": "CCL",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ J’ai vu tous les films qui sont recommandés par l’académie.",
+    "debut": 11,
+    "fin": 61,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les problèmes, elles les évitent quand c’est possible.",
+    "debut": 24,
+    "fin": 27,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Les problèmes, elles les évitent quand c’est possible.",
+    "debut": 36,
+    "fin": 56,
+    "fonction": "CCT",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
+    "debut": 30,
+    "fin": 41,
+    "fonction": "COD",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Bien qu’elles aient fourni des efforts, elles n’ont pas réussi.",
+    "debut": 43,
+    "fin": 48,
+    "fonction": "Sujet",
+    "source": "5e-09"
+  },
+  {
+    "phrase": "●​ Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
+    "debut": 23,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Je n’ai pas compris les choses qu’ils disaient. C’était incompréhensible.",
+    "debut": 59,
+    "fin": 75,
+    "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Ils mettaient la table. Les plats étaient délicieux.",
+    "debut": 17,
+    "fin": 25,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Ils mettaient la table. Les plats étaient délicieux.",
+    "debut": 45,
+    "fin": 54,
+    "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 13,
+    "fin": 17,
+    "fonction": "COD",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 49,
+    "fin": 59,
+    "fonction": "COI",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Elles ont tout compris. Alors elles ont pensé à l’avenir tous les jours.",
+    "debut": 60,
+    "fin": 74,
+    "fonction": "CCT",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Tous les jours sont les mêmes. Il pleut des cordes.",
+    "debut": 3,
+    "fin": 17,
+    "fonction": "Sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Tous les jours sont les mêmes. Il pleut des cordes.",
+    "debut": 34,
+    "fin": 36,
+    "fonction": "Sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
+    "debut": 15,
+    "fin": 51,
+    "fonction": "COI",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ Ils pensent à tous les jours gâchés par la pluie. C’est agaçant !",
+    "debut": 59,
+    "fin": 66,
+    "fonction": "Attribut du sujet",
+    "source": "5e-10"
+  },
+  {
+    "phrase": "●​ L’année dernière, il s’est abonné à cette chaîne.",
+    "debut": 3,
+    "fin": 19,
+    "fonction": "CCT",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ L’année dernière, il s’est abonné à cette chaîne.",
+    "debut": 37,
+    "fin": 51,
+    "fonction": "COI",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ J’ai entendu la nouvelle. C’est formidable !",
+    "debut": 16,
+    "fin": 27,
+    "fonction": "COD",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ J’ai entendu la nouvelle. C’est formidable !",
+    "debut": 35,
+    "fin": 45,
+    "fonction": "Attribut du sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 12,
+    "fin": 29,
+    "fonction": "COD",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 31,
+    "fin": 44,
+    "fonction": "Sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Je pense que tu te trompes. Ce que tu dis n’est pas possible.",
+    "debut": 55,
+    "fin": 63,
+    "fonction": "Attribut du sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Le complément de lieu n’est pas toujours en début de phrase.",
+    "debut": 3,
+    "fin": 24,
+    "fonction": "Sujet",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Le complément de lieu n’est pas toujours en début de phrase.",
+    "debut": 44,
+    "fin": 62,
+    "fonction": "CCL",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Cette excellente nouvelle arrivait au meilleur moment.",
+    "debut": 9,
+    "fin": 19,
+    "fonction": "Épithète",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "●​ Cette excellente nouvelle arrivait au meilleur moment.",
+    "debut": 38,
+    "fin": 56,
+    "fonction": "CCT",
+    "source": "5e-11"
+  },
+  {
+    "phrase": "1. Éric demande à Isaac de quoi il parlait avec Guillaume.",
+    "debut": 16,
+    "fin": 23,
+    "fonction": "COI",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "1. Éric demande à Isaac de quoi il parlait avec Guillaume.",
+    "debut": 32,
+    "fin": 34,
+    "fonction": "Sujet",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "2. Basile chercha comment dire la triste vérité à son frère.",
+    "debut": 34,
+    "fin": 40,
+    "fonction": "Épithète",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "2. Basile chercha comment dire la triste vérité à son frère.",
+    "debut": 48,
+    "fin": 59,
+    "fonction": "COI",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "3. Je ne sais pas qui a fait cela, c’est mystérieux.",
+    "debut": 18,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "3. Je ne sais pas qui a fait cela, c’est mystérieux.",
+    "debut": 41,
+    "fin": 51,
+    "fonction": "Attribut du sujet",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "4. J'ignore quel cadeau leur ferait plaisir.",
+    "debut": 24,
+    "fin": 28,
+    "fonction": "COI",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "4. J'ignore quel cadeau leur ferait plaisir.",
+    "debut": 36,
+    "fin": 43,
+    "fonction": "COD",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "5. Combien serons-nous à la fête demain ?",
+    "debut": 18,
+    "fin": 22,
+    "fonction": "Sujet",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "5. Combien serons-nous à la fête demain ?",
+    "debut": 33,
+    "fin": 39,
+    "fonction": "CCT",
+    "source": "5e-14"
+  },
+  {
+    "phrase": "1. Le chevalier et le docteur font feu lorsque les pirates atteignent la palissade.",
+    "debut": 70,
+    "fin": 82,
+    "fonction": "COD",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "2. Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
+    "debut": 3,
+    "fin": 18,
+    "fonction": "Sujet",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "2. Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
+    "debut": 34,
+    "fin": 73,
+    "fonction": "CC de cause",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "3. Je recharge les armes afin qu'elles soient prêtes pour la deuxième offensive.",
+    "debut": 15,
+    "fin": 24,
+    "fonction": "COD",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "4. Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
+    "debut": 17,
+    "fin": 27,
+    "fonction": "Attribut du sujet",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "4. Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
+    "debut": 43,
+    "fin": 45,
+    "fonction": "COI",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "5. Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
+    "debut": 25,
+    "fin": 40,
+    "fonction": "COD",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "5. Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
+    "debut": 50,
+    "fin": 61,
+    "fonction": "CdN",
+    "source": "5e-15"
+  },
+  {
+    "phrase": "Le vautour ajoute qu'elle n'est qu'une misérable petite créature sans intérêt.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "Sujet",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Le vautour ajoute qu'elle n'est qu'une misérable petite créature sans intérêt.",
+    "debut": 39,
+    "fin": 48,
+    "fonction": "Épithète",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Le lièvre gémit qu'il a perdu la vue, et que personne ne pourra la lui rendre.",
+    "debut": 45,
+    "fin": 53,
+    "fonction": "Sujet",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Le lièvre gémit qu'il a perdu la vue, et que personne ne pourra la lui rendre.",
+    "debut": 67,
+    "fin": 70,
+    "fonction": "COI",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "L'ours prend la parole à son tour et déclare qu'il a tenté sa chance l'année précédente.",
+    "debut": 59,
+    "fin": 68,
+    "fonction": "COD",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Mais il s'est brulé les pattes en touchant le Soleil.",
+    "debut": 20,
+    "fin": 30,
+    "fonction": "COD",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Mais il s'est brulé les pattes en touchant le Soleil.",
+    "debut": 43,
+    "fin": 52,
+    "fonction": "COD",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Mais la petite araignée répond qu'elle partira dès le lendemain, à la première heure.",
+    "debut": 31,
+    "fin": 63,
+    "fonction": "COD",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "Mais la petite araignée répond qu'elle partira dès le lendemain, à la première heure.",
+    "debut": 65,
+    "fin": 84,
+    "fonction": "CCT",
+    "source": "5e-16"
+  },
+  {
+    "phrase": "1. Dès qu'ils approchèrent s'éleva un grondement sourd.",
+    "debut": 3,
+    "fin": 26,
+    "fonction": "CCT",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "1. Dès qu'ils approchèrent s'éleva un grondement sourd.",
+    "debut": 49,
+    "fin": 54,
+    "fonction": "Épithète",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "2. Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
+    "debut": 24,
+    "fin": 39,
+    "fonction": "COD",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "2. Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
+    "debut": 53,
+    "fin": 61,
+    "fonction": "CCT",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "3. Cette course qui est réputée très difficile ne l’est pas tant que ça.",
+    "debut": 3,
+    "fin": 15,
+    "fonction": "Sujet",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "3. Cette course qui est réputée très difficile ne l’est pas tant que ça.",
+    "debut": 32,
+    "fin": 46,
+    "fonction": "Attribut du sujet",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "4. Mathilde, dont je t'ai déjà parlé, arrive demain.",
+    "debut": 21,
+    "fin": 23,
+    "fonction": "COI",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "4. Mathilde, dont je t'ai déjà parlé, arrive demain.",
+    "debut": 45,
+    "fin": 51,
+    "fonction": "CCT",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "5. Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
+    "debut": 3,
+    "fin": 9,
+    "fonction": "Sujet",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "5. Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
+    "debut": 53,
+    "fin": 64,
+    "fonction": "CCM",
+    "source": "5e-17"
+  },
+  {
+    "phrase": "1. Il jouait tranquillement lorsque sa sœur entra sans frapper.",
+    "debut": 13,
+    "fin": 27,
+    "fonction": "CCM",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "1. Il jouait tranquillement lorsque sa sœur entra sans frapper.",
+    "debut": 36,
+    "fin": 43,
+    "fonction": "Sujet",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "2. Elle claqua la porte et détruisit  sa construction.",
+    "debut": 15,
+    "fin": 23,
+    "fonction": "COD",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "2. Elle claqua la porte et détruisit  sa construction.",
+    "debut": 38,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "3. Quand j'étais petit, je voulais habiter en Australie.",
+    "debut": 17,
+    "fin": 22,
+    "fonction": "Attribut du sujet",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "3. Quand j'étais petit, je voulais habiter en Australie.",
+    "debut": 35,
+    "fin": 55,
+    "fonction": "COD",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "4. Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de",
+    "debut": 35,
+    "fin": 54,
+    "fonction": "COD",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "grandes avenues.",
+    "debut": 0,
+    "fin": 7,
+    "fonction": "Épithète",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "5. Il était le plus petit de sa classe et grandit d'un coup.",
+    "debut": 26,
+    "fin": 38,
+    "fonction": "Complément de l’adjectif",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "5. Il était le plus petit de sa classe et grandit d'un coup.",
+    "debut": 50,
+    "fin": 59,
+    "fonction": "CCM",
+    "source": "5e-18"
+  },
+  {
+    "phrase": "1. Je suppose qu'elle est allée faire des courses",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "1. Je suppose qu'elle est allée faire des courses",
+    "debut": 14,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "2. L'auteur dont tu m'as parlé est célèbre.",
+    "debut": 20,
+    "fin": 22,
+    "fonction": "COI",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "2. L'auteur dont tu m'as parlé est célèbre.",
+    "debut": 35,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "3. Il crie très fort afin que quelqu'un l'entende.",
+    "debut": 11,
+    "fin": 20,
+    "fonction": "CCM",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "3. Il crie très fort afin que quelqu'un l'entende.",
+    "debut": 21,
+    "fin": 49,
+    "fonction": "CC de but",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "4. Je crois qu'il ne reviendra plus.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "4. Je crois qu'il ne reviendra plus.",
+    "debut": 12,
+    "fin": 35,
+    "fonction": "COD",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "5. L'enfant que tu as vu est sérieux.",
+    "debut": 12,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "5. L'enfant que tu as vu est sérieux.",
+    "debut": 29,
+    "fin": 36,
+    "fonction": "Attribut du sujet",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "1.​L’élève qui a gagné le prix est très content.",
+    "debut": 23,
+    "fin": 30,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "1.​L’élève qui a gagné le prix est très content.",
+    "debut": 35,
+    "fin": 47,
+    "fonction": "Attribut du sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "2.​Le livre que j’ai lu hier est fascinant.",
+    "debut": 12,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "2.​Le livre que j’ai lu hier est fascinant.",
+    "debut": 33,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "3.​Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 9,
+    "fin": 18,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "3.​Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 35,
+    "fin": 60,
+    "fonction": "CCT",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "4.​C’est un film dont tout le monde parle.",
+    "debut": 17,
+    "fin": 21,
+    "fonction": "COI",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "4.​C’est un film dont tout le monde parle.",
+    "debut": 22,
+    "fin": 35,
+    "fonction": "Sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "5.​Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 3,
+    "fin": 44,
+    "fonction": "Sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "5.​Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 54,
+    "fin": 62,
+    "fonction": "CCL",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "1.​ Il m’a dit qu’il viendrait tard.",
+    "debut": 7,
+    "fin": 9,
+    "fonction": "COI",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "1.​ Il m’a dit qu’il viendrait tard.",
+    "debut": 31,
+    "fin": 35,
+    "fonction": "CCT",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "2.​ Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 10,
+    "fin": 18,
+    "fonction": "COD",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "2.​ Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 37,
+    "fin": 54,
+    "fonction": "CCL",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "3.​ Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 4,
+    "fin": 29,
+    "fonction": "CC de cause",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "3.​ Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 50,
+    "fin": 53,
+    "fonction": "CCT",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "4.​ Il ignore pourquoi elle est partie.",
+    "debut": 4,
+    "fin": 6,
+    "fonction": "Sujet",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "4.​ Il ignore pourquoi elle est partie.",
+    "debut": 14,
+    "fin": 38,
+    "fonction": "COD",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "5.​ L’enfant dont je parle est très intelligent.",
+    "debut": 4,
+    "fin": 26,
+    "fonction": "Sujet",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "5.​ L’enfant dont je parle est très intelligent.",
+    "debut": 31,
+    "fin": 47,
+    "fonction": "Attribut du sujet",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "Il ira se promener quand il arrêtera de pleuvoir.",
+    "debut": 19,
+    "fin": 48,
+    "fonction": "CCT",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Je suis certain qu’il arrivera à l’heure.",
+    "debut": 8,
+    "fin": 15,
+    "fonction": "Attribut du sujet",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Je suis certain qu’il arrivera à l’heure.",
+    "debut": 31,
+    "fin": 40,
+    "fonction": "CCT",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Elle a acheté un livre qui parle d’histoire.",
+    "debut": 14,
+    "fin": 22,
+    "fonction": "COD",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Elle a acheté un livre qui parle d’histoire.",
+    "debut": 33,
+    "fin": 43,
+    "fonction": "COI",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Nous réviserons si nous avons le temps.",
+    "debut": 19,
+    "fin": 23,
+    "fonction": "Sujet",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Nous réviserons si nous avons le temps.",
+    "debut": 30,
+    "fin": 38,
+    "fonction": "COD",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Il est resté à la maison parce qu’il était malade.",
+    "debut": 13,
+    "fin": 24,
+    "fonction": "CCL",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Il est resté à la maison parce qu’il était malade.",
+    "debut": 43,
+    "fin": 49,
+    "fonction": "Attribut du sujet",
+    "source": "5e-22"
+  },
+  {
+    "phrase": "Au bord de la mer, les châteaux de sable ne durent pas longtemps.",
+    "debut": 19,
+    "fin": 40,
+    "fonction": "Sujet",
+    "source": "3e-03"
+  },
+  {
+    "phrase": "Elle n’avait eu aucune nouvelle.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Elle n’avait eu aucune nouvelle.",
+    "debut": 16,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Les livres que je préfère sont des romans policiers.",
+    "debut": 0,
+    "fin": 25,
+    "fonction": "Sujet",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Les livres que je préfère sont des romans policiers.",
+    "debut": 42,
+    "fin": 51,
+    "fonction": "Épithète",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Les meilleurs athlètes que je connais font attention à leur alimentation.",
+    "debut": 4,
+    "fin": 13,
+    "fonction": "Épithète",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Les meilleurs athlètes que je connais font attention à leur alimentation.",
+    "debut": 53,
+    "fin": 72,
+    "fonction": "COI",
+    "source": "3e-04"
+  },
+  {
+    "phrase": "Là-bas, dans la forêt se cache un drôle d’oiseau.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "CCL",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "Là-bas, dans la forêt se cache un drôle d’oiseau.",
+    "debut": 31,
+    "fin": 48,
+    "fonction": "Sujet",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "Il répondit à son interlocuteur qu’il était fâché.",
+    "debut": 12,
+    "fin": 31,
+    "fonction": "COI",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "Il répondit à son interlocuteur qu’il était fâché.",
+    "debut": 32,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "C’est l’idée du siècle. Tu es génial !",
+    "debut": 13,
+    "fin": 22,
+    "fonction": "CdN",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "C’est l’idée du siècle. Tu es génial !",
+    "debut": 30,
+    "fin": 36,
+    "fonction": "Attribut du sujet",
+    "source": "3e-05"
+  },
+  {
+    "phrase": "À ma grande surprise, il a tout compris du premier coup.",
+    "debut": 27,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "3e-06"
+  },
+  {
+    "phrase": "Rien ne vous échappe, je ne peux vous cacher la vérité plus longtemps.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "3e-06"
+  },
+  {
+    "phrase": "Rien ne vous échappe, je ne peux vous cacher la vérité plus longtemps.",
+    "debut": 45,
+    "fin": 54,
+    "fonction": "COD",
+    "source": "3e-06"
+  },
+  {
+    "phrase": "Rien ne vous échappe, je ne peux vous cacher la vérité plus longtemps.",
+    "debut": 55,
+    "fin": 69,
+    "fonction": "CCT",
+    "source": "3e-06"
+  },
+  {
+    "phrase": "Je ne peux vous cacher la vérité, mais je ne dirai pas tout non plus.",
+    "debut": 55,
+    "fin": 59,
+    "fonction": "COD",
+    "source": "3e-06"
+  },
+  {
+    "phrase": "Le pays a déclaré la guerre à son ennemi.",
+    "debut": 18,
+    "fin": 27,
+    "fonction": "COD",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Le pays a déclaré la guerre à son ennemi.",
+    "debut": 28,
+    "fin": 40,
+    "fonction": "COI",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Une belle mélodie ne vieillit jamais.",
+    "debut": 4,
+    "fin": 9,
+    "fonction": "Épithète",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Une belle mélodie ne vieillit jamais.",
+    "debut": 30,
+    "fin": 36,
+    "fonction": "CCT",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Un petit mur de pierres longe le jardin.",
+    "debut": 3,
+    "fin": 8,
+    "fonction": "Épithète",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Un petit mur de pierres longe le jardin.",
+    "debut": 13,
+    "fin": 23,
+    "fonction": "CdN",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Un petit mur de pierres longe le jardin.",
+    "debut": 30,
+    "fin": 39,
+    "fonction": "COD",
+    "source": "3e-07"
+  },
+  {
+    "phrase": "Les passants pressés avaient disparu dans la ruelle.",
+    "debut": 13,
+    "fin": 20,
+    "fonction": "Épithète",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Les passants pressés avaient disparu dans la ruelle.",
+    "debut": 37,
+    "fin": 51,
+    "fonction": "CCL",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je ne cesse de penser à elle. C’est obsessionnel.",
+    "debut": 22,
+    "fin": 28,
+    "fonction": "COI",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je ne cesse de penser à elle. C’est obsessionnel.",
+    "debut": 36,
+    "fin": 48,
+    "fonction": "Attribut du sujet",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je n’arrête pas d’y aller, c’est le meilleur endroit du monde.",
+    "debut": 16,
+    "fin": 25,
+    "fonction": "COI",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je n’arrête pas d’y aller, c’est le meilleur endroit du monde.",
+    "debut": 36,
+    "fin": 44,
+    "fonction": "Épithète",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je n’arrête pas d’y aller, c’est le meilleur endroit du monde.",
+    "debut": 53,
+    "fin": 61,
+    "fonction": "CdN",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Il dit toujours : « je veux être la meilleure version de moi-même ».",
+    "debut": 7,
+    "fin": 15,
+    "fonction": "CCT",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Il dit toujours : « je veux être la meilleure version de moi-même ».",
+    "debut": 36,
+    "fin": 45,
+    "fonction": "Épithète",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Il dit toujours : « je veux être la meilleure version de moi-même ».",
+    "debut": 54,
+    "fin": 65,
+    "fonction": "CdN",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je veux avoir ce que je demande. Je suis un peu autoritaire, c’est vrai.",
+    "debut": 14,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je veux avoir ce que je demande. Je suis un peu autoritaire, c’est vrai.",
+    "debut": 41,
+    "fin": 59,
+    "fonction": "Attribut du sujet",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Je veux avoir ce que je demande. Je suis un peu autoritaire, c’est vrai.",
+    "debut": 67,
+    "fin": 71,
+    "fonction": "Attribut du sujet",
+    "source": "3e-08"
+  },
+  {
+    "phrase": "Partout, le virus est le sujet de conversation.",
+    "debut": 0,
+    "fin": 7,
+    "fonction": "CCL",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Partout, le virus est le sujet de conversation.",
+    "debut": 9,
+    "fin": 17,
+    "fonction": "Sujet",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Partout, le virus est le sujet de conversation.",
+    "debut": 31,
+    "fin": 46,
+    "fonction": "CdN",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Très lentement, l’orage couvre la région de son ombre.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "CCM",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Très lentement, l’orage couvre la région de son ombre.",
+    "debut": 31,
+    "fin": 40,
+    "fonction": "COD",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "James offre un cadeau à sa sœur. Elle est ravie.",
+    "debut": 0,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "James offre un cadeau à sa sœur. Elle est ravie.",
+    "debut": 22,
+    "fin": 31,
+    "fonction": "COI",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "James offre un cadeau à sa sœur. Elle est ravie.",
+    "debut": 42,
+    "fin": 47,
+    "fonction": "Attribut du sujet",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Mange ta soupe, ça fait grandir.",
+    "debut": 6,
+    "fin": 14,
+    "fonction": "COD",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "Je pense qu’il faut bien avoir conscience que ce n’est pas durable.",
+    "debut": 59,
+    "fin": 66,
+    "fonction": "Attribut du sujet",
+    "source": "3e-12"
+  },
+  {
+    "phrase": "À perte de vue, on ne voit que les dunes.",
+    "debut": 0,
+    "fin": 14,
+    "fonction": "CCL",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "À perte de vue, on ne voit que les dunes.",
+    "debut": 16,
+    "fin": 18,
+    "fonction": "Sujet",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "À perte de vue, on ne voit que les dunes.",
+    "debut": 31,
+    "fin": 40,
+    "fonction": "COD",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "En Espagne, les chapeaux de paille protègent du soleil.",
+    "debut": 0,
+    "fin": 10,
+    "fonction": "CCL",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "En Espagne, les chapeaux de paille protègent du soleil.",
+    "debut": 25,
+    "fin": 34,
+    "fonction": "CdN",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "En Espagne, les chapeaux de paille protègent du soleil.",
+    "debut": 45,
+    "fin": 54,
+    "fonction": "COI",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "Paul envoie une lettre à son frère.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "Paul envoie une lettre à son frère.",
+    "debut": 12,
+    "fin": 22,
+    "fonction": "COD",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "Paul envoie une lettre à son frère.",
+    "debut": 23,
+    "fin": 34,
+    "fonction": "COI",
+    "source": "3e-16"
+  },
+  {
+    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 3,
+    "fin": 53,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 62,
+    "fin": 71,
+    "fonction": "COI",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 72,
+    "fin": 100,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "2. Jamais la peur n’avait étreint Paul.",
+    "debut": 10,
+    "fin": 17,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "2. Jamais la peur n’avait étreint Paul.",
+    "debut": 34,
+    "fin": 38,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
+    "debut": 21,
+    "fin": 32,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
+    "debut": 36,
+    "fin": 38,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
+    "debut": 53,
+    "fin": 65,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "4. Il passa le sel à sa sœur.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "4. Il passa le sel à sa sœur.",
+    "debut": 12,
+    "fin": 18,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "4. Il passa le sel à sa sœur.",
+    "debut": 19,
+    "fin": 28,
+    "fonction": "COI",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "5. Le troupeau, à cause du berger, a perdu son chemin.",
+    "debut": 3,
+    "fin": 14,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "5. Le troupeau, à cause du berger, a perdu son chemin.",
+    "debut": 43,
+    "fin": 53,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "6. Les électeurs ont élu M. Obama.",
+    "debut": 3,
+    "fin": 16,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "6. Les électeurs ont élu M. Obama.",
+    "debut": 25,
+    "fin": 33,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 13,
+    "fin": 31,
+    "fonction": "CCT",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 32,
+    "fin": 52,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 3,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 50,
+    "fin": 52,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 57,
+    "fin": 77,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
+    "debut": 10,
+    "fin": 19,
+    "fonction": "COI",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
+    "debut": 20,
+    "fin": 42,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "10. Il retire ce qu’il a dit.",
+    "debut": 4,
+    "fin": 6,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "10. Il retire ce qu’il a dit.",
+    "debut": 14,
+    "fin": 28,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "1. Il ne rencontra personne sur sa route.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "1. Il ne rencontra personne sur sa route.",
+    "debut": 28,
+    "fin": 40,
+    "fonction": "CCL",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "2. Il lui donna du fil à retordre.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "2. Il lui donna du fil à retordre.",
+    "debut": 6,
+    "fin": 9,
+    "fonction": "COI",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "3. Je rêve de partir en vacances.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "3. Je rêve de partir en vacances.",
+    "debut": 11,
+    "fin": 32,
+    "fonction": "COI",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "4. Il est inutile de se fâcher.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "4. Il est inutile de se fâcher.",
+    "debut": 10,
+    "fin": 17,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "5. Les mauvaises nouvelles semblent toujours arriver au pire moment.",
+    "debut": 7,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "5. Les mauvaises nouvelles semblent toujours arriver au pire moment.",
+    "debut": 53,
+    "fin": 67,
+    "fonction": "CCT",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "6. Qui part à la chasse perd sa place.",
+    "debut": 3,
+    "fin": 23,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "6. Qui part à la chasse perd sa place.",
+    "debut": 29,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "7. Tricher n’est pas acceptable.",
+    "debut": 3,
+    "fin": 10,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "7. Tricher n’est pas acceptable.",
+    "debut": 21,
+    "fin": 31,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "8. Il a l’air appétissant ce gâteau.",
+    "debut": 14,
+    "fin": 25,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
+    "debut": 3,
+    "fin": 9,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
+    "debut": 10,
+    "fin": 22,
+    "fonction": "CdN",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
+    "debut": 27,
+    "fin": 50,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "10. L’histoire que j’ai racontée aux enfants les a terrorisés.",
+    "debut": 15,
+    "fin": 18,
+    "fonction": "COD",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "10. L’histoire que j’ai racontée aux enfants les a terrorisés.",
+    "debut": 45,
+    "fin": 48,
+    "fonction": "COD",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "1. Il joua du violoncelle toute la nuit.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "1. Il joua du violoncelle toute la nuit.",
+    "debut": 11,
+    "fin": 25,
+    "fonction": "COI",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "2. Elle était amoureuse de lui.",
+    "debut": 3,
+    "fin": 7,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "2. Elle était amoureuse de lui.",
+    "debut": 24,
+    "fin": 30,
+    "fonction": "Complément de l’adjectif",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "3. Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
+    "debut": 3,
+    "fin": 14,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "3. Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
+    "debut": 55,
+    "fin": 67,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "4. Au bord du lac, il laissa couler ses larmes.",
+    "debut": 3,
+    "fin": 17,
+    "fonction": "CCL",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "4. Au bord du lac, il laissa couler ses larmes.",
+    "debut": 19,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "5. Il fallait à présent lancer l’appel de détresse.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "5. Il fallait à présent lancer l’appel de détresse.",
+    "debut": 31,
+    "fin": 50,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "6. Les pages du livre avaient été jaunies par le temps.",
+    "debut": 3,
+    "fin": 12,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "6. Les pages du livre avaient été jaunies par le temps.",
+    "debut": 13,
+    "fin": 21,
+    "fonction": "CdN",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 7,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 44,
+    "fin": 55,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 66,
+    "fin": 71,
+    "fonction": "Épithète",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "8. Il regretta amèrement son geste.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "8. Il regretta amèrement son geste.",
+    "debut": 25,
+    "fin": 34,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 12,
+    "fin": 16,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 18,
+    "fin": 22,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 74,
+    "fin": 83,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "10. L’idée ne lui était pas venue à l’esprit.",
+    "debut": 4,
+    "fin": 10,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "1. On voit tout en bas, dans la ville, les toits gris",
+    "debut": 3,
+    "fin": 5,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "2. Elle ne se souvient jamais de ce qu’on lui a dit.",
+    "debut": 3,
+    "fin": 7,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "2. Elle ne se souvient jamais de ce qu’on lui a dit.",
+    "debut": 30,
+    "fin": 51,
+    "fonction": "COI",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "3. Elle enlève au condamné ses effets personnels.",
+    "debut": 3,
+    "fin": 7,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "3. Elle enlève au condamné ses effets personnels.",
+    "debut": 15,
+    "fin": 26,
+    "fonction": "COI",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "4. J’ai rendez-vous avec la fille de cet homme.",
+    "debut": 34,
+    "fin": 46,
+    "fonction": "CdN",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "5. Il fallait à présent lancer la proposition.",
+    "debut": 31,
+    "fin": 45,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "6. Le vœu que je fais, c’est que tu sois aimable.",
+    "debut": 10,
+    "fin": 13,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "6. Le vœu que je fais, c’est que tu sois aimable.",
+    "debut": 41,
+    "fin": 48,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "7. L’idée ne lui était pas venue à l’esprit.",
+    "debut": 3,
+    "fin": 9,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "8. Perdre ne le décourage jamais.",
+    "debut": 3,
+    "fin": 9,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "9. Il trouvera aussi une maison comme il n'en existe aucune.",
+    "debut": 21,
+    "fin": 59,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "10. Il trouva l’adresse facilement.",
+    "debut": 24,
+    "fin": 34,
+    "fonction": "CCM",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "11. Il semble assez heureux.",
+    "debut": 14,
+    "fin": 27,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "12. La nuit, tous les hiboux sont éveillés.",
+    "debut": 4,
+    "fin": 11,
+    "fonction": "CCT",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "12. La nuit, tous les hiboux sont éveillés.",
+    "debut": 34,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "13. Il s’assit sur le canapé.",
+    "debut": 15,
+    "fin": 28,
+    "fonction": "CCL",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "14. Il mangea sa soupe sans un bruit.",
+    "debut": 23,
+    "fin": 36,
+    "fonction": "CCM",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "15. Que serait ta vie si tu n’avais ta famille ?",
+    "debut": 15,
+    "fin": 21,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "15. Que serait ta vie si tu n’avais ta famille ?",
+    "debut": 36,
+    "fin": 46,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "16. Il voulait prendre la fuite.",
+    "debut": 23,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "17. Il donna à chacun un bon conseil.",
+    "debut": 13,
+    "fin": 21,
+    "fonction": "COI",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "17. Il donna à chacun un bon conseil.",
+    "debut": 25,
+    "fin": 28,
+    "fonction": "Épithète",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "18. Les nouveaux joueurs sont bons.",
+    "debut": 8,
+    "fin": 16,
+    "fonction": "Épithète",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "18. Les nouveaux joueurs sont bons.",
+    "debut": 30,
+    "fin": 34,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "19. Les meilleurs gâteaux paraissent gras.",
+    "debut": 8,
+    "fin": 17,
+    "fonction": "Épithète",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "19. Les meilleurs gâteaux paraissent gras.",
+    "debut": 37,
+    "fin": 41,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "20. Les anciennes maisons semblent solides.",
+    "debut": 4,
+    "fin": 25,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "20. Les anciennes maisons semblent solides.",
+    "debut": 35,
+    "fin": 42,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  }
+]
