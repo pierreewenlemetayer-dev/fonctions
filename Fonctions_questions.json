@@ -3729,5 +3729,89 @@
     "fin": 54,
     "fonction": "CC de but",
     "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Traverser cette forêt en pleine nuit exigeait un certain courage.",
+    "debut": 0,
+    "fin": 36,
+    "fonction": "Sujet",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Depuis son retour de voyage, mon oncle est devenu un excellent cuisinier.",
+    "debut": 50,
+    "fin": 72,
+    "fonction": "Attribut du sujet",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Cette histoire, ma grand-mère nous la racontait chaque hiver.",
+    "debut": 35,
+    "fin": 37,
+    "fonction": "COD",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le directeur s’adressa aux nouveaux élèves avec bienveillance.",
+    "debut": 23,
+    "fin": 42,
+    "fonction": "COI",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le chat, immobile, observait les oiseaux sur le rebord de la fenêtre.",
+    "debut": 9,
+    "fin": 17,
+    "fonction": "Épithète",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le chat, immobile, observait les oiseaux sur le rebord de la fenêtre.",
+    "debut": 41,
+    "fin": 68,
+    "fonction": "CCL",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le chat, immobile, observait les oiseaux sur le rebord de la fenêtre.",
+    "debut": 55,
+    "fin": 68,
+    "fonction": "CdN",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le désir de découvrir de nouveaux horizons animait ces jeunes explorateurs.",
+    "debut": 9,
+    "fin": 42,
+    "fonction": "CdN",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Les habitants étaient favorables à la construction d’une bibliothèque.",
+    "debut": 33,
+    "fin": 69,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Au pied des montagnes enneigées, quelques maisons formaient un petit village.",
+    "debut": 0,
+    "fin": 31,
+    "fonction": "CCL",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Parce que le brouillard était trop épais, le pilote renonça à décoller.",
+    "debut": 0,
+    "fin": 40,
+    "fonction": "CC de cause",
+    "source": "creation-lot-02"
+  },
+  {
+    "phrase": "Le jardinier recouvrit les jeunes plants afin que le gel ne les abîme pas.",
+    "debut": 41,
+    "fin": 73,
+    "fonction": "CC de but",
+    "source": "creation-lot-02"
   }
 ]
