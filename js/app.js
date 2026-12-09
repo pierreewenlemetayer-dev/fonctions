@@ -66,6 +66,8 @@ const allKeys=groups.flatMap(g=>g.keys);let selectedKeys=null;
 const gear=document.createElement('button');gear.type='button';gear.textContent='⚙';gear.title='Paramètres';gear.setAttribute('aria-label','Paramètres');gear.style.cssText='display:block;margin:0 auto;background:transparent;border:0;color:inherit;font-size:2rem;line-height:1.2;cursor:pointer;padding:0 10px';
 document.querySelector('.print-tools').after(gear);
 const dialog=document.createElement('dialog');dialog.style.cssText='width:min(540px,90vw);max-height:85vh;overflow:auto;border:1px solid #91a6c0;border-radius:12px;padding:20px;background:#fff;color:#263d58;font:inherit';document.body.append(dialog);
+// Un clic sur le fond extérieur annule les modifications non validées.
+let outsideDown=false;const outsideDialog=e=>{const b=dialog.getBoundingClientRect();return e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)};dialog.addEventListener('pointerdown',e=>{outsideDown=outsideDialog(e)});dialog.addEventListener('click',e=>{if(outsideDown&&outsideDialog(e))dialog.close();outsideDown=false});dialog.addEventListener('close',()=>{outsideDown=false});
 const allowed=k=>!selectedKeys||selectedKeys.includes(k);
 const availableButton=b=>groups.find(g=>g.key===b.dataset.class).keys.some(allowed);
 function refreshChoices(){buttons.forEach(b=>{const off=!availableButton(b);b.disabled=off||locked;b.style.opacity=off?'0.35':'';b.style.filter=off?'grayscale(1)':''});gear.disabled=index>=0&&index<deck.length;gear.style.opacity=gear.disabled?'.4':'1'}
