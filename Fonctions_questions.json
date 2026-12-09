@@ -3939,5 +3939,131 @@
     "fin": 61,
     "fonction": "COD",
     "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Personne ne s’attendait à une telle nouvelle.",
+    "debut": 0,
+    "fin": 8,
+    "fonction": "Sujet",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Personne ne s’attendait à une telle nouvelle.",
+    "debut": 24,
+    "fin": 44,
+    "fonction": "COI",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Faute de preuves, le juge ordonna la libération du suspect.",
+    "debut": 0,
+    "fin": 16,
+    "fonction": "CC de cause",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Faute de preuves, le juge ordonna la libération du suspect.",
+    "debut": 34,
+    "fin": 58,
+    "fonction": "COD",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Cette région est riche en ressources naturelles.",
+    "debut": 23,
+    "fin": 47,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Chaque dimanche, le vieil homme déposait des fleurs devant la statue.",
+    "debut": 0,
+    "fin": 15,
+    "fonction": "CCT",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Chaque dimanche, le vieil homme déposait des fleurs devant la statue.",
+    "debut": 52,
+    "fin": 68,
+    "fonction": "CCL",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "La jeune actrice, radieuse, salua chaleureusement le public.",
+    "debut": 18,
+    "fin": 26,
+    "fonction": "Épithète",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "La jeune actrice, radieuse, salua chaleureusement le public.",
+    "debut": 34,
+    "fin": 49,
+    "fonction": "CCM",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Les ruines du château demeuraient inaccessibles.",
+    "debut": 11,
+    "fin": 21,
+    "fonction": "CdN",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Les ruines du château demeuraient inaccessibles.",
+    "debut": 34,
+    "fin": 47,
+    "fonction": "Attribut du sujet",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Pour que chacun puisse entendre ses paroles, l’orateur saisit un microphone.",
+    "debut": 0,
+    "fin": 43,
+    "fonction": "CC de but",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Pour que chacun puisse entendre ses paroles, l’orateur saisit un microphone.",
+    "debut": 62,
+    "fin": 75,
+    "fonction": "COD",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Le capitaine était soucieux de la sécurité de son équipage.",
+    "debut": 28,
+    "fin": 58,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Puisque la route était coupée, nous avons opté pour un autre itinéraire.",
+    "debut": 0,
+    "fin": 29,
+    "fonction": "CC de cause",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Puisque la route était coupée, nous avons opté pour un autre itinéraire.",
+    "debut": 47,
+    "fin": 71,
+    "fonction": "COI",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Ceux qui avaient terminé leur travail quittèrent la salle sans bruit.",
+    "debut": 0,
+    "fin": 37,
+    "fonction": "Sujet",
+    "source": "creation-lot-04"
+  },
+  {
+    "phrase": "Ceux qui avaient terminé leur travail quittèrent la salle sans bruit.",
+    "debut": 58,
+    "fin": 68,
+    "fonction": "CCM",
+    "source": "creation-lot-04"
   }
 ]
