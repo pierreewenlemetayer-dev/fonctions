@@ -3,11 +3,66 @@ const $=id=>document.getElementById(id), buttons=[...document.querySelectorAll('
 const label=x=>({CdN:'Complément du nom',CCT:'CC de temps',CCL:'CC de lieu',CCM:'CC de manière'}[x]||x);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function markup(q){const a=Array.from(q.phrase);return esc(a.slice(0,q.debut).join(''))+'<u>'+esc(a.slice(q.debut,q.fin).join(''))+'</u>'+esc(a.slice(q.fin).join(''));}
+const explanations={
+  "Sujet": [
+    "Le sujet commande l’accord du verbe. On peut généralement l’encadrer par « c’est… qui » ou « ce sont… qui ».",
+    "<u>Sam</u> donne un cadeau à sa sœur.",
+    "→ C’est <u>Sam</u> qui donne un cadeau à sa sœur."
+  ],
+  "COD": [
+    "Le COD complète directement le verbe, sans préposition. On peut souvent le remplacer par « le », « la » ou « les ». Il répond souvent à la question « Qui ? » ou « Quoi ? », mais attention, l’attribut aussi, et le sujet parfois.",
+    "Sam donne <u>un cadeau</u> à sa sœur.",
+    "→ Sam <u>le</u> donne à sa sœur."
+  ],
+  "COI": [
+    "Le COI complète le verbe indirectement, par l’intermédiaire d’une préposition (le plus souvent « à » ou « de »). On peut souvent le remplacer par « lui », « leur », « y » ou « en ».",
+    "Sam donne un cadeau <u>à sa sœur</u>.",
+    "→ Sam <u>lui</u> donne un cadeau."
+  ],
+  "Attribut du sujet": [
+    "L’attribut du sujet donne une caractéristique ou une identité au sujet par l’intermédiaire d’un verbe attributif (« être » et les verbes qui peuvent être remplacés par « être » : sembler, paraître, devenir, rester…).",
+    "Sam semble <u>heureux</u>.",
+    "Sam semble <u>un frère particulièrement attentionné</u>."
+  ],
+  "Épithète": [
+    "L’épithète caractérise un nom sans l’intermédiaire d’un verbe attributif. Elle peut généralement être supprimée. Lorsqu’il s’agit d’un adjectif, celui-ci s’accorde avec le nom qu’il caractérise.",
+    "Sam donne un cadeau <u>magnifique</u> à sa sœur.",
+    "Sam donne un cadeau <u>qui vient du Japon</u> à sa sœur."
+  ],
+  "CdN": [
+    "Le complément du nom apporte une précision sur un nom. Il est introduit par une préposition (le plus souvent « à » ou « de ») et peut généralement être supprimé.",
+    "Sam donne un cadeau <u>de grande valeur</u> à sa sœur."
+  ],
+  "Complément de l’adjectif": [
+    "Le complément de l’adjectif précise le sens d’un adjectif. Il est généralement introduit par une préposition (le plus souvent « à » ou « de »).",
+    "Sam, fier <u>de sa trouvaille</u>, donne un cadeau à sa sœur."
+  ],
+  "CCT": [
+    "Il indique quand, depuis quand, pendant combien de temps ou à quelle fréquence se déroule l’action. Il est souvent, mais pas toujours, supprimable ou déplaçable.",
+    "<u>Ce matin</u>, Sam donne un cadeau à sa sœur."
+  ],
+  "CCL": [
+    "Il indique où se déroule l’action, d’où l’on vient ou vers quel lieu on se dirige. Il est souvent, mais pas toujours, supprimable ou déplaçable.",
+    "<u>Dans le salon</u>, Sam donne un cadeau à sa sœur."
+  ],
+  "CCM": [
+    "Il indique de quelle manière l’action est accomplie. Il répond à la question « Comment ? ». Il est souvent, mais pas toujours, supprimable ou déplaçable.",
+    "<u>Avec délicatesse</u>, Sam donne un cadeau à sa sœur."
+  ],
+  "CC de cause": [
+    "Il indique la raison pour laquelle un fait se produit. Il répond à la question « Pour quelle raison ? ». Il est souvent, mais pas toujours, supprimable ou déplaçable.",
+    "<u>Parce qu’elle a réussi son examen</u>, Sam donne un cadeau à sa sœur."
+  ],
+  "CC de but": [
+    "Il indique l’objectif que l’on cherche à atteindre. Il répond à la question « Dans quel but ? ». Il est souvent, mais pas toujours, supprimable ou déplaçable.",
+    "<u>Pour lui faire plaisir</u>, Sam donne un cadeau à sa sœur."
+  ]
+};
 let data=[],deck=[],index=-1,part=0,score=0,locked=true,history=[],completed=[];
 const active=()=>index>=0&&index<deck.length;
 function build(n){const pool=[...data],out=[],counts={},used=new Set();for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}for(const q of pool){const key=JSON.stringify([q.phrase,q.debut,q.fin]);if(used.has(key)||(counts[q.fonction]||0)>=n/5)continue;out.push(q);used.add(key);counts[q.fonction]=(counts[q.fonction]||0)+1;if(out.length===n)return out;}throw Error('Corpus insuffisant');}
 function render(){locked=false;$('word').innerHTML=markup(deck[index]);$('feedback').textContent='';$('next').hidden=true;$('print-results').hidden=true;$('question').textContent='Question '+(index+1)+'/'+deck.length;$('progress').textContent='Partie '+part;$('score').textContent='Score : '+score;buttons.forEach(b=>{b.disabled=false;b.classList.remove('correct','wrong')});}
-function choose(f){if(locked||!active())return;locked=true;const q=deck[index],ok=f===q.fonction;score+=Number(ok);history.push({q,f,ok});buttons.forEach(b=>{b.disabled=true;if(b.dataset.class===q.fonction)b.classList.add('correct');else if(b.dataset.class===f)b.classList.add('wrong')});$('score').textContent='Score : '+score;$('feedback').textContent=(ok?'Bonne réponse ! ':'Ce n’est pas la bonne réponse. ')+label(q.fonction);$('next').textContent=index===deck.length-1?'Voir le résultat':'Suivant';$('next').hidden=false;$('next').focus();}
+function choose(f){if(locked||!active())return;locked=true;const q=deck[index],ok=f===q.fonction;score+=Number(ok);history.push({q,f,ok});buttons.forEach(b=>{b.disabled=true;if(b.dataset.class===q.fonction)b.classList.add('correct');else if(b.dataset.class===f)b.classList.add('wrong')});$('score').textContent='Score : '+score;if(ok){$('feedback').textContent='Bonne réponse ! '+label(q.fonction);}else{const [method,...examples]=explanations[q.fonction];$('feedback').innerHTML='<div style="color:#922f2f">Ce n’est pas la bonne réponse.</div><strong>Bonne réponse : '+esc(label(q.fonction))+'</strong><div style="border-top:1px solid #91a6c0;margin-top:10px;padding-top:10px;font-size:.95rem;line-height:1.55">'+esc(method)+'<div style="margin-top:10px"><strong>'+(examples.length>1&&!examples[1].startsWith('→')?'Exemples :':'Exemple :')+'</strong>'+examples.map(e=>'<div>'+e+'</div>').join('')+'</div></div>';}$('next').textContent=index===deck.length-1?'Voir le résultat':'Suivant';$('next').hidden=false;$('next').focus();}
 buttons.forEach(b=>{b.disabled=true;b.addEventListener('click',()=>choose(b.dataset.class))});
 $('next').addEventListener('click',()=>{if(!active()){try{deck=build(Number($('count').value));}catch(e){$('feedback').textContent=e.message;return;}part++;index=0;score=0;history=[];$('count').disabled=true;render();return;}if(!locked)return;if(index+1<deck.length){index++;render();return;}index=deck.length;completed.push({part,score,history:[...history]});$('word').textContent=score+' / '+deck.length;$('feedback').textContent='Partie terminée !';$('next').textContent='Recommencer';$('print-results').hidden=false;$('count').disabled=false;});
 $('print-toggle').addEventListener('click',()=>{const p=$('print-options');p.hidden=!p.hidden;$('print-toggle').setAttribute('aria-expanded',String(!p.hidden));});
