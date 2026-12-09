@@ -3659,5 +3659,75 @@
     "fin": 38,
     "fonction": "Attribut du sujet",
     "source": "synthese-p3"
+  },
+  {
+    "phrase": "Au sommet de la colline se dressait une ancienne forteresse.",
+    "debut": 36,
+    "fin": 59,
+    "fonction": "Sujet",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Malgré les années, cette demeure semblait parfaitement intacte.",
+    "debut": 42,
+    "fin": 62,
+    "fonction": "Attribut du sujet",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Les villageois redoutaient que la rivière déborde.",
+    "debut": 27,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Le jeune garçon se souvenait de cette étrange rencontre.",
+    "debut": 29,
+    "fin": 55,
+    "fonction": "COI",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Une lumière vacillante éclairait le fond du couloir.",
+    "debut": 12,
+    "fin": 22,
+    "fonction": "Épithète",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Les habitants du quartier se réunirent sur la place.",
+    "debut": 14,
+    "fin": 25,
+    "fonction": "CdN",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "La jeune musicienne était fière de ses progrès.",
+    "debut": 32,
+    "fin": 46,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Lorsque les dernières lueurs du jour disparurent, les voyageurs reprirent leur marche.",
+    "debut": 0,
+    "fin": 48,
+    "fonction": "CCT",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "En raison des fortes pluies, les organisateurs annulèrent la rencontre.",
+    "debut": 0,
+    "fin": 27,
+    "fonction": "CC de cause",
+    "source": "creation-lot-01"
+  },
+  {
+    "phrase": "Le navigateur consulta sa carte pour éviter les récifs.",
+    "debut": 32,
+    "fin": 54,
+    "fonction": "CC de but",
+    "source": "creation-lot-01"
   }
 ]
