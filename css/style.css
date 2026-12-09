@@ -48,33 +48,35 @@ header .print-tools{margin:-12px auto 18px}
 @media(max-width:700px){.status{gap:5px}.student-name{font-size:.75rem;gap:3px}.student-name input{width:clamp(60px,19vw,110px);padding:5px 4px;font-size:.75rem}#progress,#score{font-size:.8rem}}
 
 
-/* Palette 6 — Crème & pétrole. Les couleurs de validation restent vert/rouge. */
-:root{color:#285b60;background:#fffcf5}
-h1{color:#306f75}
-h1 a:focus-visible{outline-color:#306f75}
-.game{background:#fffefa;border-color:#e5d9c6;box-shadow:0 10px 28px #8b80651a}
-.word{background:#fff9eb;border-color:#d7bd91;color:#285b60}
-.word-text,.feedback,.feedback strong,.status{color:#285b60}
-button{background:#fff1d8;border-color:#d7bd91;color:#285b60}
-.group button{background:#fff1d8;border-color:#d7bd91;color:#285b60}
-.group button:hover:not(:disabled){background:#f9e5c1}
-button:focus-visible{outline-color:#306f75}
-.subchoices button{background:#dcefed;border-color:#86b4af;color:#285b60}
-.subchoices button:hover:not(:disabled){background:#c8e3df;border-color:#679e99}
-.subchoices button:focus-visible{outline-color:#306f75}
-.next{background:#306f75;border-color:#306f75;color:#fff}
-.next:hover:not(:disabled){background:#285b60;border-color:#285b60}
-.student-name input{color:#285b60;border-color:#86b4af}
-.student-name input:focus-visible{outline-color:#306f75}
-.text-link,.print-options .text-link{color:#285b60}
-.text-link:hover:not(:disabled),.print-options .text-link:hover:not(:disabled){color:#306f75}
-.print-options button{background:transparent;border:0;color:#285b60}
-footer{color:#647a77}
+/* Palette — Bleu nuit & ocre. Les couleurs de validation restent vert/rouge. */
+:root{color:#263d58;background:#faf8f1}
+h1{color:#263d58}
+h1 a:focus-visible{outline-color:#263d58}
+.game{background:#fffefa;border-color:#d6cbb3;box-shadow:0 10px 28px #263d581a}
+.word{background:#e8edf4;border-color:#c49a42;color:#263d58}
+.word-text,.feedback,.feedback strong,.status{color:#263d58}
+button{background:#eac36d;border-color:#c49a42;color:#263d58}
+.group button{background:#eac36d;border-color:#c49a42;color:#263d58}
+.group button:hover:not(:disabled){background:#e2b452}
+button:focus-visible{outline-color:#263d58}
+.subchoices button{background:#e8edf4;border-color:#91a6c0;color:#263d58}
+.subchoices button:hover:not(:disabled){background:#d6e0ed;border-color:#7088a5}
+.subchoices button:focus-visible{outline-color:#263d58}
+.next{background:#263d58;border-color:#263d58;color:#fff}
+.next:hover:not(:disabled){background:#263d58;border-color:#263d58}
+.student-name input{color:#263d58;border-color:#91a6c0}
+.student-name input:focus-visible{outline-color:#263d58}
+.text-link,.print-options .text-link{color:#263d58}
+.text-link:hover:not(:disabled),.print-options .text-link:hover:not(:disabled){color:#263d58}
+.print-options button{background:transparent;border:0;color:#263d58}
+footer{color:#657184}
 button.correct,.subchoices button.correct{background:#d5f3df;border-color:#3c9861;color:#215d37}
 button.wrong,.subchoices button.wrong{background:#ffe0e0;border-color:#d35c5c;color:#922f2f}
 
 /* Lien d'impression du bandeau : aucun fond hérité de l'ancien thème rose. */
-#print-toggle{background:transparent;border:0;color:#285b60;padding:4px 7px;border-radius:0}
-#print-toggle:hover:not(:disabled){background:transparent;color:#306f75}
+#print-toggle{background:transparent;border:0;color:#263d58;padding:4px 7px;border-radius:0}
+#print-toggle:hover:not(:disabled){background:transparent;color:#263d58}
 
-.identity{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-bottom:20px}.identity select,.print-options select{font:inherit;color:inherit;padding:5px;border:1px solid #86b4af;border-radius:6px;background:white}.word-text{font-size:clamp(1.15rem,2.2vw,1.65rem);line-height:1.55}.word-text u{text-underline-offset:4px;text-decoration-thickness:2px}.layout{grid-template-columns:minmax(145px,1fr) minmax(0,2.6fr) minmax(145px,1fr);grid-template-rows:auto 1fr;min-height:0}.group.left button,.group.right button{min-height:48px}.group button.correct{background:#d5f3df;color:#215d37;border-color:#3c9861}.group button.wrong{background:#ffe0e0;color:#922f2f;border-color:#d35c5c}[hidden]{display:none!important}@media(max-width:700px){.layout{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.word{grid-column:1/3;grid-row:1}.group.top{grid-column:1/3;grid-row:2;flex-direction:row}.group.left{grid-column:1;grid-row:3}.group.right{grid-column:2;grid-row:3}}
+.identity{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-bottom:20px}.identity select,.print-options select{font:inherit;color:inherit;padding:5px;border:1px solid #91a6c0;border-radius:6px;background:white}.word-text{font-size:clamp(1.15rem,2.2vw,1.65rem);line-height:1.55}.word-text u{text-underline-offset:4px;text-decoration-thickness:2px}.layout{grid-template-columns:minmax(145px,1fr) minmax(0,2.6fr) minmax(145px,1fr);grid-template-rows:auto 1fr;min-height:0}.group.left button,.group.right button{min-height:48px}.group button.correct{background:#d5f3df;color:#215d37;border-color:#3c9861}.group button.wrong{background:#ffe0e0;color:#922f2f;border-color:#d35c5c}[hidden]{display:none!important}@media(max-width:700px){.layout{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto}.word{grid-column:1/3;grid-row:1}.group.top{grid-column:1/3;grid-row:2;flex-direction:row}.group.left{grid-column:1;grid-row:3}.group.right{grid-column:2;grid-row:3}}
+/* Contraste des commandes et conservation des couleurs de correction. */
+button:hover:not(:disabled){background:#e2b452}.next:hover:not(:disabled){background:#182c44;border-color:#182c44}.word{border-color:#91a6c0}
