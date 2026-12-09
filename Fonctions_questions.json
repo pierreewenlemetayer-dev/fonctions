@@ -3813,5 +3813,131 @@
     "fin": 73,
     "fonction": "CC de but",
     "source": "creation-lot-02"
+  },
+  {
+    "phrase": "À l’aube, une épaisse brume recouvrait la vallée.",
+    "debut": 0,
+    "fin": 8,
+    "fonction": "CCT",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "À l’aube, une épaisse brume recouvrait la vallée.",
+    "debut": 10,
+    "fin": 27,
+    "fonction": "Sujet",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "La petite fille serrait son ours en peluche avec tendresse.",
+    "debut": 24,
+    "fin": 43,
+    "fonction": "COD",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "La petite fille serrait son ours en peluche avec tendresse.",
+    "debut": 44,
+    "fin": 58,
+    "fonction": "CCM",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Les alpinistes étaient conscients des dangers de cette ascension.",
+    "debut": 34,
+    "fin": 64,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Épuisés, les coureurs regagnèrent lentement les vestiaires.",
+    "debut": 0,
+    "fin": 7,
+    "fonction": "Épithète",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Épuisés, les coureurs regagnèrent lentement les vestiaires.",
+    "debut": 34,
+    "fin": 43,
+    "fonction": "CCM",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Le bruit des vagues paraissait assourdissant.",
+    "debut": 9,
+    "fin": 19,
+    "fonction": "CdN",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Le bruit des vagues paraissait assourdissant.",
+    "debut": 31,
+    "fin": 44,
+    "fonction": "Attribut du sujet",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Par manque de place, le musée a renoncé à cette exposition.",
+    "debut": 0,
+    "fin": 19,
+    "fonction": "CC de cause",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Par manque de place, le musée a renoncé à cette exposition.",
+    "debut": 40,
+    "fin": 58,
+    "fonction": "COI",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Le chevalier dégaina son épée pour défendre ses compagnons.",
+    "debut": 21,
+    "fin": 29,
+    "fonction": "COD",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Le chevalier dégaina son épée pour défendre ses compagnons.",
+    "debut": 30,
+    "fin": 58,
+    "fonction": "CC de but",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Dans les profondeurs de l’océan vivent des créatures mystérieuses.",
+    "debut": 0,
+    "fin": 31,
+    "fonction": "CCL",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Dans les profondeurs de l’océan vivent des créatures mystérieuses.",
+    "debut": 39,
+    "fin": 65,
+    "fonction": "Sujet",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Les enfants étaient impatients de découvrir leurs cadeaux.",
+    "debut": 31,
+    "fin": 57,
+    "fonction": "Complément de l’adjectif",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Comme la nuit approchait, les randonneurs cherchèrent un abri.",
+    "debut": 0,
+    "fin": 24,
+    "fonction": "CC de cause",
+    "source": "creation-lot-03"
+  },
+  {
+    "phrase": "Comme la nuit approchait, les randonneurs cherchèrent un abri.",
+    "debut": 54,
+    "fin": 61,
+    "fonction": "COD",
+    "source": "creation-lot-03"
   }
 ]
