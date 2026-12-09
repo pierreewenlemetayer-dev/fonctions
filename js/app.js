@@ -25,7 +25,7 @@ const explanations={
     "Sam semble <u>un frère particulièrement attentionné</u>."
   ],
   "Épithète": [
-    "L’épithète caractérise un nom sans l’intermédiaire d’un verbe attributif. Elle peut généralement être supprimée. Lorsqu’il s’agit d’un adjectif, celui-ci s’accorde avec le nom qu’il caractérise.",
+    "L’épithète caractérise un nom sans l’intermédiaire d’un verbe attributif. Elle peut généralement être supprimée.",
     "Sam donne un cadeau <u>magnifique</u> à sa sœur.",
     "Sam donne un cadeau <u>qui vient du Japon</u> à sa sœur."
   ],
