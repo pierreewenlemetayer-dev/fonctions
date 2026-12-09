@@ -1988,128 +1988,128 @@
     "source": "5e-11"
   },
   {
-    "phrase": "1. Éric demande à Isaac de quoi il parlait avec Guillaume.",
-    "debut": 16,
-    "fin": 23,
+    "phrase": "Éric demande à Isaac de quoi il parlait avec Guillaume.",
+    "debut": 13,
+    "fin": 20,
     "fonction": "COI",
     "source": "5e-14"
   },
   {
-    "phrase": "1. Éric demande à Isaac de quoi il parlait avec Guillaume.",
-    "debut": 32,
-    "fin": 34,
+    "phrase": "Éric demande à Isaac de quoi il parlait avec Guillaume.",
+    "debut": 29,
+    "fin": 31,
     "fonction": "Sujet",
     "source": "5e-14"
   },
   {
-    "phrase": "2. Basile chercha comment dire la triste vérité à son frère.",
-    "debut": 34,
-    "fin": 40,
+    "phrase": "Basile chercha comment dire la triste vérité à son frère.",
+    "debut": 31,
+    "fin": 37,
     "fonction": "Épithète",
     "source": "5e-14"
   },
   {
-    "phrase": "2. Basile chercha comment dire la triste vérité à son frère.",
-    "debut": 48,
-    "fin": 59,
+    "phrase": "Basile chercha comment dire la triste vérité à son frère.",
+    "debut": 45,
+    "fin": 56,
     "fonction": "COI",
     "source": "5e-14"
   },
   {
-    "phrase": "3. Je ne sais pas qui a fait cela, c’est mystérieux.",
-    "debut": 18,
-    "fin": 33,
+    "phrase": "Je ne sais pas qui a fait cela, c’est mystérieux.",
+    "debut": 15,
+    "fin": 30,
     "fonction": "COD",
     "source": "5e-14"
   },
   {
-    "phrase": "3. Je ne sais pas qui a fait cela, c’est mystérieux.",
-    "debut": 41,
-    "fin": 51,
+    "phrase": "Je ne sais pas qui a fait cela, c’est mystérieux.",
+    "debut": 38,
+    "fin": 48,
     "fonction": "Attribut du sujet",
     "source": "5e-14"
   },
   {
-    "phrase": "4. J'ignore quel cadeau leur ferait plaisir.",
-    "debut": 24,
-    "fin": 28,
+    "phrase": "J'ignore quel cadeau leur ferait plaisir.",
+    "debut": 21,
+    "fin": 25,
     "fonction": "COI",
     "source": "5e-14"
   },
   {
-    "phrase": "4. J'ignore quel cadeau leur ferait plaisir.",
-    "debut": 36,
-    "fin": 43,
+    "phrase": "J'ignore quel cadeau leur ferait plaisir.",
+    "debut": 33,
+    "fin": 40,
     "fonction": "COD",
     "source": "5e-14"
   },
   {
-    "phrase": "5. Combien serons-nous à la fête demain ?",
-    "debut": 18,
-    "fin": 22,
+    "phrase": "Combien serons-nous à la fête demain ?",
+    "debut": 15,
+    "fin": 19,
     "fonction": "Sujet",
     "source": "5e-14"
   },
   {
-    "phrase": "5. Combien serons-nous à la fête demain ?",
-    "debut": 33,
-    "fin": 39,
+    "phrase": "Combien serons-nous à la fête demain ?",
+    "debut": 30,
+    "fin": 36,
     "fonction": "CCT",
     "source": "5e-14"
   },
   {
-    "phrase": "1. Le chevalier et le docteur font feu lorsque les pirates atteignent la palissade.",
-    "debut": 70,
-    "fin": 82,
+    "phrase": "Le chevalier et le docteur font feu lorsque les pirates atteignent la palissade.",
+    "debut": 67,
+    "fin": 79,
     "fonction": "COD",
     "source": "5e-15"
   },
   {
-    "phrase": "2. Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
-    "debut": 3,
-    "fin": 18,
+    "phrase": "Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
+    "debut": 0,
+    "fin": 15,
     "fonction": "Sujet",
     "source": "5e-15"
   },
   {
-    "phrase": "2. Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
-    "debut": 34,
-    "fin": 73,
+    "phrase": "Les assaillants font demi-tour parce qu'ils ne sont pas assez nombreux.",
+    "debut": 31,
+    "fin": 70,
     "fonction": "CC de cause",
     "source": "5e-15"
   },
   {
-    "phrase": "3. Je recharge les armes afin qu'elles soient prêtes pour la deuxième offensive.",
-    "debut": 15,
-    "fin": 24,
+    "phrase": "Je recharge les armes afin qu'elles soient prêtes pour la deuxième offensive.",
+    "debut": 12,
+    "fin": 21,
     "fonction": "COD",
     "source": "5e-15"
   },
   {
-    "phrase": "4. Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
-    "debut": 17,
-    "fin": 27,
+    "phrase": "Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
+    "debut": 14,
+    "fin": 24,
     "fonction": "Attribut du sujet",
     "source": "5e-15"
   },
   {
-    "phrase": "4. Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
-    "debut": 43,
-    "fin": 45,
+    "phrase": "Comme je suis trop jeune pour tirer, on m'a confié cette mission.",
+    "debut": 40,
+    "fin": 42,
     "fonction": "COI",
     "source": "5e-15"
   },
   {
-    "phrase": "5. Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
-    "debut": 25,
-    "fin": 40,
+    "phrase": "Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
+    "debut": 22,
+    "fin": 37,
     "fonction": "COD",
     "source": "5e-15"
   },
   {
-    "phrase": "5. Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
-    "debut": 50,
-    "fin": 61,
+    "phrase": "Tandis que je réalise cette opération, un coup de pistolet éclate dans un buisson.",
+    "debut": 47,
+    "fin": 58,
     "fonction": "CdN",
     "source": "5e-15"
   },
@@ -2177,121 +2177,121 @@
     "source": "5e-16"
   },
   {
-    "phrase": "1. Dès qu'ils approchèrent s'éleva un grondement sourd.",
-    "debut": 3,
-    "fin": 26,
+    "phrase": "Dès qu'ils approchèrent s'éleva un grondement sourd.",
+    "debut": 0,
+    "fin": 23,
     "fonction": "CCT",
     "source": "5e-17"
   },
   {
-    "phrase": "1. Dès qu'ils approchèrent s'éleva un grondement sourd.",
-    "debut": 49,
-    "fin": 54,
+    "phrase": "Dès qu'ils approchèrent s'éleva un grondement sourd.",
+    "debut": 46,
+    "fin": 51,
     "fonction": "Épithète",
     "source": "5e-17"
   },
   {
-    "phrase": "2. Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
-    "debut": 24,
-    "fin": 39,
+    "phrase": "Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
+    "debut": 21,
+    "fin": 36,
     "fonction": "COD",
     "source": "5e-17"
   },
   {
-    "phrase": "2. Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
-    "debut": 53,
-    "fin": 61,
+    "phrase": "Roger, qui dirigeait mille personnes, se montrait rarement souriant.",
+    "debut": 50,
+    "fin": 58,
     "fonction": "CCT",
     "source": "5e-17"
   },
   {
-    "phrase": "3. Cette course qui est réputée très difficile ne l’est pas tant que ça.",
-    "debut": 3,
-    "fin": 15,
+    "phrase": "Cette course qui est réputée très difficile ne l’est pas tant que ça.",
+    "debut": 0,
+    "fin": 12,
     "fonction": "Sujet",
     "source": "5e-17"
   },
   {
-    "phrase": "3. Cette course qui est réputée très difficile ne l’est pas tant que ça.",
-    "debut": 32,
-    "fin": 46,
+    "phrase": "Cette course qui est réputée très difficile ne l’est pas tant que ça.",
+    "debut": 29,
+    "fin": 43,
     "fonction": "Attribut du sujet",
     "source": "5e-17"
   },
   {
-    "phrase": "4. Mathilde, dont je t'ai déjà parlé, arrive demain.",
-    "debut": 21,
-    "fin": 23,
+    "phrase": "Mathilde, dont je t'ai déjà parlé, arrive demain.",
+    "debut": 18,
+    "fin": 20,
     "fonction": "COI",
     "source": "5e-17"
   },
   {
-    "phrase": "4. Mathilde, dont je t'ai déjà parlé, arrive demain.",
-    "debut": 45,
-    "fin": 51,
+    "phrase": "Mathilde, dont je t'ai déjà parlé, arrive demain.",
+    "debut": 42,
+    "fin": 48,
     "fonction": "CCT",
     "source": "5e-17"
   },
   {
-    "phrase": "5. Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
-    "debut": 3,
-    "fin": 9,
+    "phrase": "Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
+    "debut": 0,
+    "fin": 6,
     "fonction": "Sujet",
     "source": "5e-17"
   },
   {
-    "phrase": "5. Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
-    "debut": 53,
-    "fin": 64,
+    "phrase": "Sylvie, qui était pourtant si réservée, s'exprima avec fougue ce soir-là.",
+    "debut": 50,
+    "fin": 61,
     "fonction": "CCM",
     "source": "5e-17"
   },
   {
-    "phrase": "1. Il jouait tranquillement lorsque sa sœur entra sans frapper.",
-    "debut": 13,
-    "fin": 27,
+    "phrase": "Il jouait tranquillement lorsque sa sœur entra sans frapper.",
+    "debut": 10,
+    "fin": 24,
     "fonction": "CCM",
     "source": "5e-18"
   },
   {
-    "phrase": "1. Il jouait tranquillement lorsque sa sœur entra sans frapper.",
-    "debut": 36,
-    "fin": 43,
+    "phrase": "Il jouait tranquillement lorsque sa sœur entra sans frapper.",
+    "debut": 33,
+    "fin": 40,
     "fonction": "Sujet",
     "source": "5e-18"
   },
   {
-    "phrase": "2. Elle claqua la porte et détruisit  sa construction.",
-    "debut": 15,
-    "fin": 23,
+    "phrase": "Elle claqua la porte et détruisit  sa construction.",
+    "debut": 12,
+    "fin": 20,
     "fonction": "COD",
     "source": "5e-18"
   },
   {
-    "phrase": "2. Elle claqua la porte et détruisit  sa construction.",
-    "debut": 38,
-    "fin": 53,
+    "phrase": "Elle claqua la porte et détruisit  sa construction.",
+    "debut": 35,
+    "fin": 50,
     "fonction": "COD",
     "source": "5e-18"
   },
   {
-    "phrase": "3. Quand j'étais petit, je voulais habiter en Australie.",
-    "debut": 17,
-    "fin": 22,
+    "phrase": "Quand j'étais petit, je voulais habiter en Australie.",
+    "debut": 14,
+    "fin": 19,
     "fonction": "Attribut du sujet",
     "source": "5e-18"
   },
   {
-    "phrase": "3. Quand j'étais petit, je voulais habiter en Australie.",
-    "debut": 35,
-    "fin": 55,
+    "phrase": "Quand j'étais petit, je voulais habiter en Australie.",
+    "debut": 32,
+    "fin": 52,
     "fonction": "COD",
     "source": "5e-18"
   },
   {
-    "phrase": "4. Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de",
-    "debut": 35,
-    "fin": 54,
+    "phrase": "Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de",
+    "debut": 32,
+    "fin": 51,
     "fonction": "COD",
     "source": "5e-18"
   },
@@ -2303,226 +2303,226 @@
     "source": "5e-18"
   },
   {
-    "phrase": "5. Il était le plus petit de sa classe et grandit d'un coup.",
-    "debut": 26,
-    "fin": 38,
+    "phrase": "Il était le plus petit de sa classe et grandit d'un coup.",
+    "debut": 23,
+    "fin": 35,
     "fonction": "Complément de l’adjectif",
     "source": "5e-18"
   },
   {
-    "phrase": "5. Il était le plus petit de sa classe et grandit d'un coup.",
-    "debut": 50,
-    "fin": 59,
+    "phrase": "Il était le plus petit de sa classe et grandit d'un coup.",
+    "debut": 47,
+    "fin": 56,
     "fonction": "CCM",
     "source": "5e-18"
   },
   {
-    "phrase": "1. Je suppose qu'elle est allée faire des courses",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Je suppose qu'elle est allée faire des courses",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "5e-19"
   },
   {
-    "phrase": "1. Je suppose qu'elle est allée faire des courses",
-    "debut": 14,
-    "fin": 49,
+    "phrase": "Je suppose qu'elle est allée faire des courses",
+    "debut": 11,
+    "fin": 46,
     "fonction": "COD",
     "source": "5e-19"
   },
   {
-    "phrase": "2. L'auteur dont tu m'as parlé est célèbre.",
-    "debut": 20,
-    "fin": 22,
+    "phrase": "L'auteur dont tu m'as parlé est célèbre.",
+    "debut": 17,
+    "fin": 19,
     "fonction": "COI",
     "source": "5e-19"
   },
   {
-    "phrase": "2. L'auteur dont tu m'as parlé est célèbre.",
-    "debut": 35,
-    "fin": 42,
+    "phrase": "L'auteur dont tu m'as parlé est célèbre.",
+    "debut": 32,
+    "fin": 39,
     "fonction": "Attribut du sujet",
     "source": "5e-19"
   },
   {
-    "phrase": "3. Il crie très fort afin que quelqu'un l'entende.",
-    "debut": 11,
-    "fin": 20,
+    "phrase": "Il crie très fort afin que quelqu'un l'entende.",
+    "debut": 8,
+    "fin": 17,
     "fonction": "CCM",
     "source": "5e-19"
   },
   {
-    "phrase": "3. Il crie très fort afin que quelqu'un l'entende.",
-    "debut": 21,
-    "fin": 49,
+    "phrase": "Il crie très fort afin que quelqu'un l'entende.",
+    "debut": 18,
+    "fin": 46,
     "fonction": "CC de but",
     "source": "5e-19"
   },
   {
-    "phrase": "4. Je crois qu'il ne reviendra plus.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Je crois qu'il ne reviendra plus.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "5e-19"
   },
   {
-    "phrase": "4. Je crois qu'il ne reviendra plus.",
-    "debut": 12,
-    "fin": 35,
-    "fonction": "COD",
-    "source": "5e-19"
-  },
-  {
-    "phrase": "5. L'enfant que tu as vu est sérieux.",
-    "debut": 12,
-    "fin": 15,
-    "fonction": "COD",
-    "source": "5e-19"
-  },
-  {
-    "phrase": "5. L'enfant que tu as vu est sérieux.",
-    "debut": 29,
-    "fin": 36,
-    "fonction": "Attribut du sujet",
-    "source": "5e-19"
-  },
-  {
-    "phrase": "1.​L’élève qui a gagné le prix est très content.",
-    "debut": 23,
-    "fin": 30,
-    "fonction": "COD",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "1.​L’élève qui a gagné le prix est très content.",
-    "debut": 35,
-    "fin": 47,
-    "fonction": "Attribut du sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "2.​Le livre que j’ai lu hier est fascinant.",
-    "debut": 12,
-    "fin": 15,
-    "fonction": "COD",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "2.​Le livre que j’ai lu hier est fascinant.",
-    "debut": 33,
-    "fin": 42,
-    "fonction": "Attribut du sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "3.​Voici le jardin où nous jouions quand nous étions enfants.",
+    "phrase": "Je crois qu'il ne reviendra plus.",
     "debut": 9,
-    "fin": 18,
+    "fin": 32,
+    "fonction": "COD",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "L'enfant que tu as vu est sérieux.",
+    "debut": 9,
+    "fin": 12,
+    "fonction": "COD",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "L'enfant que tu as vu est sérieux.",
+    "debut": 26,
+    "fin": 33,
+    "fonction": "Attribut du sujet",
+    "source": "5e-19"
+  },
+  {
+    "phrase": "​L’élève qui a gagné le prix est très content.",
+    "debut": 21,
+    "fin": 28,
     "fonction": "COD",
     "source": "5e-20"
   },
   {
-    "phrase": "3.​Voici le jardin où nous jouions quand nous étions enfants.",
-    "debut": 35,
-    "fin": 60,
-    "fonction": "CCT",
+    "phrase": "​L’élève qui a gagné le prix est très content.",
+    "debut": 33,
+    "fin": 45,
+    "fonction": "Attribut du sujet",
     "source": "5e-20"
   },
   {
-    "phrase": "4.​C’est un film dont tout le monde parle.",
-    "debut": 17,
-    "fin": 21,
-    "fonction": "COI",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "4.​C’est un film dont tout le monde parle.",
-    "debut": 22,
-    "fin": 35,
-    "fonction": "Sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "5.​Les amis avec qui je suis parti en voyage habitent à Québec.",
-    "debut": 3,
-    "fin": 44,
-    "fonction": "Sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "5.​Les amis avec qui je suis parti en voyage habitent à Québec.",
-    "debut": 54,
-    "fin": 62,
-    "fonction": "CCL",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "1.​ Il m’a dit qu’il viendrait tard.",
-    "debut": 7,
-    "fin": 9,
-    "fonction": "COI",
-    "source": "5e-21"
-  },
-  {
-    "phrase": "1.​ Il m’a dit qu’il viendrait tard.",
-    "debut": 31,
-    "fin": 35,
-    "fonction": "CCT",
-    "source": "5e-21"
-  },
-  {
-    "phrase": "2.​ Voici le livre que j’ai emprunté à la bibliothèque.",
+    "phrase": "​Le livre que j’ai lu hier est fascinant.",
     "debut": 10,
-    "fin": 18,
+    "fin": 13,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​Le livre que j’ai lu hier est fascinant.",
+    "debut": 31,
+    "fin": 40,
+    "fonction": "Attribut du sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 7,
+    "fin": 16,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 33,
+    "fin": 58,
+    "fonction": "CCT",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​C’est un film dont tout le monde parle.",
+    "debut": 15,
+    "fin": 19,
+    "fonction": "COI",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​C’est un film dont tout le monde parle.",
+    "debut": 20,
+    "fin": 33,
+    "fonction": "Sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 1,
+    "fin": 42,
+    "fonction": "Sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 52,
+    "fin": 60,
+    "fonction": "CCL",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "​ Il m’a dit qu’il viendrait tard.",
+    "debut": 5,
+    "fin": 7,
+    "fonction": "COI",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "​ Il m’a dit qu’il viendrait tard.",
+    "debut": 29,
+    "fin": 33,
+    "fonction": "CCT",
+    "source": "5e-21"
+  },
+  {
+    "phrase": "​ Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 8,
+    "fin": 16,
     "fonction": "COD",
     "source": "5e-21"
   },
   {
-    "phrase": "2.​ Voici le livre que j’ai emprunté à la bibliothèque.",
-    "debut": 37,
-    "fin": 54,
+    "phrase": "​ Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 35,
+    "fin": 52,
     "fonction": "CCL",
     "source": "5e-21"
   },
   {
-    "phrase": "3.​ Comme elle était fatiguée, elle s’est couchée tôt.",
-    "debut": 4,
-    "fin": 29,
+    "phrase": "​ Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 2,
+    "fin": 27,
     "fonction": "CC de cause",
     "source": "5e-21"
   },
   {
-    "phrase": "3.​ Comme elle était fatiguée, elle s’est couchée tôt.",
-    "debut": 50,
-    "fin": 53,
+    "phrase": "​ Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 48,
+    "fin": 51,
     "fonction": "CCT",
     "source": "5e-21"
   },
   {
-    "phrase": "4.​ Il ignore pourquoi elle est partie.",
-    "debut": 4,
-    "fin": 6,
+    "phrase": "​ Il ignore pourquoi elle est partie.",
+    "debut": 2,
+    "fin": 4,
     "fonction": "Sujet",
     "source": "5e-21"
   },
   {
-    "phrase": "4.​ Il ignore pourquoi elle est partie.",
-    "debut": 14,
-    "fin": 38,
+    "phrase": "​ Il ignore pourquoi elle est partie.",
+    "debut": 12,
+    "fin": 36,
     "fonction": "COD",
     "source": "5e-21"
   },
   {
-    "phrase": "5.​ L’enfant dont je parle est très intelligent.",
-    "debut": 4,
-    "fin": 26,
+    "phrase": "​ L’enfant dont je parle est très intelligent.",
+    "debut": 2,
+    "fin": 24,
     "fonction": "Sujet",
     "source": "5e-21"
   },
   {
-    "phrase": "5.​ L’enfant dont je parle est très intelligent.",
-    "debut": 31,
-    "fin": 47,
+    "phrase": "​ L’enfant dont je parle est très intelligent.",
+    "debut": 29,
+    "fin": 45,
     "fonction": "Attribut du sujet",
     "source": "5e-21"
   },
@@ -2989,681 +2989,681 @@
     "source": "3e-16"
   },
   {
-    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
-    "debut": 3,
-    "fin": 53,
+    "phrase": "Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 0,
+    "fin": 50,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
-    "debut": 62,
-    "fin": 71,
+    "phrase": "Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 59,
+    "fin": 68,
     "fonction": "COI",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "1. Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
-    "debut": 72,
-    "fin": 100,
+    "phrase": "Les journalistes, les reporters et les internautes donnent au public des informations importantes.",
+    "debut": 69,
+    "fin": 97,
     "fonction": "COD",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "2. Jamais la peur n’avait étreint Paul.",
-    "debut": 10,
-    "fin": 17,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "2. Jamais la peur n’avait étreint Paul.",
-    "debut": 34,
-    "fin": 38,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
-    "debut": 21,
-    "fin": 32,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
-    "debut": 36,
-    "fin": 38,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "3. Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
-    "debut": 53,
-    "fin": 65,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "4. Il passa le sel à sa sœur.",
-    "debut": 3,
-    "fin": 5,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "4. Il passa le sel à sa sœur.",
-    "debut": 12,
-    "fin": 18,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "4. Il passa le sel à sa sœur.",
-    "debut": 19,
-    "fin": 28,
-    "fonction": "COI",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "5. Le troupeau, à cause du berger, a perdu son chemin.",
-    "debut": 3,
+    "phrase": "Jamais la peur n’avait étreint Paul.",
+    "debut": 7,
     "fin": 14,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "5. Le troupeau, à cause du berger, a perdu son chemin.",
-    "debut": 43,
-    "fin": 53,
+    "phrase": "Jamais la peur n’avait étreint Paul.",
+    "debut": 31,
+    "fin": 35,
     "fonction": "COD",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "6. Les électeurs ont élu M. Obama.",
-    "debut": 3,
-    "fin": 16,
+    "phrase": "Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
+    "debut": 18,
+    "fin": 29,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "6. Les électeurs ont élu M. Obama.",
-    "debut": 25,
-    "fin": 33,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
+    "debut": 33,
+    "fin": 35,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
-    "debut": 13,
-    "fin": 31,
-    "fonction": "CCT",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "7. Je reçois tous les mercredis mon magazine préféré.",
-    "debut": 32,
-    "fin": 52,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
-    "debut": 3,
-    "fin": 21,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "phrase": "Maman, que serait mon bonheur si tu ne me donnais tant d’amour ?",
     "debut": 50,
-    "fin": 52,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "8. Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
-    "debut": 57,
-    "fin": 77,
+    "fin": 62,
     "fonction": "COD",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Il passa le sel à sa sœur.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
-    "debut": 10,
-    "fin": 19,
+    "phrase": "Il passa le sel à sa sœur.",
+    "debut": 9,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il passa le sel à sa sœur.",
+    "debut": 16,
+    "fin": 25,
     "fonction": "COI",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "9. Il dit à sa sœur qu’elle est formidable.",
-    "debut": 20,
-    "fin": 42,
-    "fonction": "COD",
-    "source": "synthese-p2-ex1"
-  },
-  {
-    "phrase": "10. Il retire ce qu’il a dit.",
-    "debut": 4,
-    "fin": 6,
+    "phrase": "Le troupeau, à cause du berger, a perdu son chemin.",
+    "debut": 0,
+    "fin": 11,
     "fonction": "Sujet",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "10. Il retire ce qu’il a dit.",
-    "debut": 14,
-    "fin": 28,
+    "phrase": "Le troupeau, à cause du berger, a perdu son chemin.",
+    "debut": 40,
+    "fin": 50,
     "fonction": "COD",
     "source": "synthese-p2-ex1"
   },
   {
-    "phrase": "1. Il ne rencontra personne sur sa route.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Les électeurs ont élu M. Obama.",
+    "debut": 0,
+    "fin": 13,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Les électeurs ont élu M. Obama.",
+    "debut": 22,
+    "fin": 30,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 10,
+    "fin": 28,
+    "fonction": "CCT",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Je reçois tous les mercredis mon magazine préféré.",
+    "debut": 29,
+    "fin": 49,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 0,
+    "fin": 18,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 47,
+    "fin": 49,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Tous les mercredis sont des jours de fête, car je lis mon magazine préféré.",
+    "debut": 54,
+    "fin": 74,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il dit à sa sœur qu’elle est formidable.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il dit à sa sœur qu’elle est formidable.",
+    "debut": 7,
+    "fin": 16,
+    "fonction": "COI",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il dit à sa sœur qu’elle est formidable.",
+    "debut": 17,
+    "fin": 39,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il retire ce qu’il a dit.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il retire ce qu’il a dit.",
+    "debut": 10,
+    "fin": 24,
+    "fonction": "COD",
+    "source": "synthese-p2-ex1"
+  },
+  {
+    "phrase": "Il ne rencontra personne sur sa route.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "1. Il ne rencontra personne sur sa route.",
-    "debut": 28,
-    "fin": 40,
+    "phrase": "Il ne rencontra personne sur sa route.",
+    "debut": 25,
+    "fin": 37,
     "fonction": "CCL",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "2. Il lui donna du fil à retordre.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Il lui donna du fil à retordre.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "2. Il lui donna du fil à retordre.",
-    "debut": 6,
-    "fin": 9,
+    "phrase": "Il lui donna du fil à retordre.",
+    "debut": 3,
+    "fin": 6,
     "fonction": "COI",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "3. Je rêve de partir en vacances.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Je rêve de partir en vacances.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "3. Je rêve de partir en vacances.",
-    "debut": 11,
-    "fin": 32,
+    "phrase": "Je rêve de partir en vacances.",
+    "debut": 8,
+    "fin": 29,
     "fonction": "COI",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "4. Il est inutile de se fâcher.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Il est inutile de se fâcher.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "4. Il est inutile de se fâcher.",
-    "debut": 10,
-    "fin": 17,
+    "phrase": "Il est inutile de se fâcher.",
+    "debut": 7,
+    "fin": 14,
     "fonction": "Attribut du sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "5. Les mauvaises nouvelles semblent toujours arriver au pire moment.",
-    "debut": 7,
-    "fin": 16,
+    "phrase": "Les mauvaises nouvelles semblent toujours arriver au pire moment.",
+    "debut": 4,
+    "fin": 13,
     "fonction": "Épithète",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "5. Les mauvaises nouvelles semblent toujours arriver au pire moment.",
-    "debut": 53,
-    "fin": 67,
+    "phrase": "Les mauvaises nouvelles semblent toujours arriver au pire moment.",
+    "debut": 50,
+    "fin": 64,
     "fonction": "CCT",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "6. Qui part à la chasse perd sa place.",
-    "debut": 3,
-    "fin": 23,
+    "phrase": "Qui part à la chasse perd sa place.",
+    "debut": 0,
+    "fin": 20,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "6. Qui part à la chasse perd sa place.",
-    "debut": 29,
-    "fin": 37,
+    "phrase": "Qui part à la chasse perd sa place.",
+    "debut": 26,
+    "fin": 34,
     "fonction": "COD",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "7. Tricher n’est pas acceptable.",
-    "debut": 3,
-    "fin": 10,
+    "phrase": "Tricher n’est pas acceptable.",
+    "debut": 0,
+    "fin": 7,
     "fonction": "Sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "7. Tricher n’est pas acceptable.",
-    "debut": 21,
-    "fin": 31,
+    "phrase": "Tricher n’est pas acceptable.",
+    "debut": 18,
+    "fin": 28,
     "fonction": "Attribut du sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "8. Il a l’air appétissant ce gâteau.",
-    "debut": 14,
-    "fin": 25,
-    "fonction": "Attribut du sujet",
-    "source": "synthese-p2-ex2"
-  },
-  {
-    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
-    "debut": 3,
-    "fin": 9,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex2"
-  },
-  {
-    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
-    "debut": 10,
+    "phrase": "Il a l’air appétissant ce gâteau.",
+    "debut": 11,
     "fin": 22,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "L’idée de cet homme est meilleure que la mienne.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex2"
+  },
+  {
+    "phrase": "L’idée de cet homme est meilleure que la mienne.",
+    "debut": 7,
+    "fin": 19,
     "fonction": "CdN",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "9. L’idée de cet homme est meilleure que la mienne.",
-    "debut": 27,
-    "fin": 50,
+    "phrase": "L’idée de cet homme est meilleure que la mienne.",
+    "debut": 24,
+    "fin": 47,
     "fonction": "Attribut du sujet",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "10. L’histoire que j’ai racontée aux enfants les a terrorisés.",
-    "debut": 15,
-    "fin": 18,
+    "phrase": "L’histoire que j’ai racontée aux enfants les a terrorisés.",
+    "debut": 11,
+    "fin": 14,
     "fonction": "COD",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "10. L’histoire que j’ai racontée aux enfants les a terrorisés.",
-    "debut": 45,
-    "fin": 48,
+    "phrase": "L’histoire que j’ai racontée aux enfants les a terrorisés.",
+    "debut": 41,
+    "fin": 44,
     "fonction": "COD",
     "source": "synthese-p2-ex2"
   },
   {
-    "phrase": "1. Il joua du violoncelle toute la nuit.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Il joua du violoncelle toute la nuit.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "1. Il joua du violoncelle toute la nuit.",
-    "debut": 11,
-    "fin": 25,
+    "phrase": "Il joua du violoncelle toute la nuit.",
+    "debut": 8,
+    "fin": 22,
     "fonction": "COI",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "2. Elle était amoureuse de lui.",
-    "debut": 3,
-    "fin": 7,
+    "phrase": "Elle était amoureuse de lui.",
+    "debut": 0,
+    "fin": 4,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "2. Elle était amoureuse de lui.",
-    "debut": 24,
-    "fin": 30,
+    "phrase": "Elle était amoureuse de lui.",
+    "debut": 21,
+    "fin": 27,
     "fonction": "Complément de l’adjectif",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "3. Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
-    "debut": 3,
-    "fin": 14,
+    "phrase": "Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
+    "debut": 0,
+    "fin": 11,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "3. Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
-    "debut": 55,
-    "fin": 67,
+    "phrase": "Les bergers, quoi qu’on en dise, n’avaient pas fait leur travail.",
+    "debut": 52,
+    "fin": 64,
     "fonction": "COD",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "4. Au bord du lac, il laissa couler ses larmes.",
-    "debut": 3,
-    "fin": 17,
+    "phrase": "Au bord du lac, il laissa couler ses larmes.",
+    "debut": 0,
+    "fin": 14,
     "fonction": "CCL",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "4. Au bord du lac, il laissa couler ses larmes.",
-    "debut": 19,
-    "fin": 21,
+    "phrase": "Au bord du lac, il laissa couler ses larmes.",
+    "debut": 16,
+    "fin": 18,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "5. Il fallait à présent lancer l’appel de détresse.",
-    "debut": 3,
-    "fin": 5,
+    "phrase": "Il fallait à présent lancer l’appel de détresse.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "5. Il fallait à présent lancer l’appel de détresse.",
-    "debut": 31,
-    "fin": 50,
+    "phrase": "Il fallait à présent lancer l’appel de détresse.",
+    "debut": 28,
+    "fin": 47,
     "fonction": "COD",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "6. Les pages du livre avaient été jaunies par le temps.",
-    "debut": 3,
-    "fin": 12,
+    "phrase": "Les pages du livre avaient été jaunies par le temps.",
+    "debut": 0,
+    "fin": 9,
     "fonction": "Sujet",
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "6. Les pages du livre avaient été jaunies par le temps.",
-    "debut": 13,
-    "fin": 21,
-    "fonction": "CdN",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
-    "debut": 7,
-    "fin": 16,
-    "fonction": "Épithète",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
-    "debut": 44,
-    "fin": 55,
-    "fonction": "COD",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "7. Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
-    "debut": 66,
-    "fin": 71,
-    "fonction": "Épithète",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "8. Il regretta amèrement son geste.",
-    "debut": 3,
-    "fin": 5,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "8. Il regretta amèrement son geste.",
-    "debut": 25,
-    "fin": 34,
-    "fonction": "COD",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
-    "debut": 3,
-    "fin": 5,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
-    "debut": 12,
-    "fin": 16,
-    "fonction": "Attribut du sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
-    "debut": 18,
-    "fin": 22,
-    "fonction": "Attribut du sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "9. Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
-    "debut": 74,
-    "fin": 83,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "10. L’idée ne lui était pas venue à l’esprit.",
-    "debut": 4,
-    "fin": 10,
-    "fonction": "Sujet",
-    "source": "synthese-p2-ex3"
-  },
-  {
-    "phrase": "1. On voit tout en bas, dans la ville, les toits gris",
-    "debut": 3,
-    "fin": 5,
-    "fonction": "Sujet",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "2. Elle ne se souvient jamais de ce qu’on lui a dit.",
-    "debut": 3,
-    "fin": 7,
-    "fonction": "Sujet",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "2. Elle ne se souvient jamais de ce qu’on lui a dit.",
-    "debut": 30,
-    "fin": 51,
-    "fonction": "COI",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "3. Elle enlève au condamné ses effets personnels.",
-    "debut": 3,
-    "fin": 7,
-    "fonction": "Sujet",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "3. Elle enlève au condamné ses effets personnels.",
-    "debut": 15,
-    "fin": 26,
-    "fonction": "COI",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "4. J’ai rendez-vous avec la fille de cet homme.",
-    "debut": 34,
-    "fin": 46,
-    "fonction": "CdN",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "5. Il fallait à présent lancer la proposition.",
-    "debut": 31,
-    "fin": 45,
-    "fonction": "COD",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "6. Le vœu que je fais, c’est que tu sois aimable.",
+    "phrase": "Les pages du livre avaient été jaunies par le temps.",
     "debut": 10,
+    "fin": 18,
+    "fonction": "CdN",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 4,
     "fin": 13,
+    "fonction": "Épithète",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 41,
+    "fin": 52,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Les premières lueurs du jour caressaient les roseaux de rayons dorés.",
+    "debut": 63,
+    "fin": 68,
+    "fonction": "Épithète",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il regretta amèrement son geste.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il regretta amèrement son geste.",
+    "debut": 22,
+    "fin": 31,
+    "fonction": "COD",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 9,
+    "fin": 13,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 15,
+    "fin": 19,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "Il était beau, fier, et très conscient des avantages dont l’avait doué la nature.",
+    "debut": 71,
+    "fin": 80,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "L’idée ne lui était pas venue à l’esprit.",
+    "debut": 0,
+    "fin": 6,
+    "fonction": "Sujet",
+    "source": "synthese-p2-ex3"
+  },
+  {
+    "phrase": "On voit tout en bas, dans la ville, les toits gris",
+    "debut": 0,
+    "fin": 2,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Elle ne se souvient jamais de ce qu’on lui a dit.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Elle ne se souvient jamais de ce qu’on lui a dit.",
+    "debut": 27,
+    "fin": 48,
+    "fonction": "COI",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Elle enlève au condamné ses effets personnels.",
+    "debut": 0,
+    "fin": 4,
+    "fonction": "Sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Elle enlève au condamné ses effets personnels.",
+    "debut": 12,
+    "fin": 23,
+    "fonction": "COI",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "J’ai rendez-vous avec la fille de cet homme.",
+    "debut": 31,
+    "fin": 43,
+    "fonction": "CdN",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Il fallait à présent lancer la proposition.",
+    "debut": 28,
+    "fin": 42,
     "fonction": "COD",
     "source": "synthese-p3"
   },
   {
-    "phrase": "6. Le vœu que je fais, c’est que tu sois aimable.",
-    "debut": 41,
-    "fin": 48,
+    "phrase": "Le vœu que je fais, c’est que tu sois aimable.",
+    "debut": 7,
+    "fin": 10,
+    "fonction": "COD",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Le vœu que je fais, c’est que tu sois aimable.",
+    "debut": 38,
+    "fin": 45,
     "fonction": "Attribut du sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "7. L’idée ne lui était pas venue à l’esprit.",
-    "debut": 3,
-    "fin": 9,
+    "phrase": "L’idée ne lui était pas venue à l’esprit.",
+    "debut": 0,
+    "fin": 6,
     "fonction": "Sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "8. Perdre ne le décourage jamais.",
-    "debut": 3,
-    "fin": 9,
+    "phrase": "Perdre ne le décourage jamais.",
+    "debut": 0,
+    "fin": 6,
     "fonction": "Sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "9. Il trouvera aussi une maison comme il n'en existe aucune.",
-    "debut": 21,
-    "fin": 59,
+    "phrase": "Il trouvera aussi une maison comme il n'en existe aucune.",
+    "debut": 18,
+    "fin": 56,
     "fonction": "COD",
     "source": "synthese-p3"
   },
   {
-    "phrase": "10. Il trouva l’adresse facilement.",
-    "debut": 24,
-    "fin": 34,
+    "phrase": "Il trouva l’adresse facilement.",
+    "debut": 20,
+    "fin": 30,
     "fonction": "CCM",
     "source": "synthese-p3"
   },
   {
-    "phrase": "11. Il semble assez heureux.",
-    "debut": 14,
-    "fin": 27,
+    "phrase": "Il semble assez heureux.",
+    "debut": 10,
+    "fin": 23,
     "fonction": "Attribut du sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "12. La nuit, tous les hiboux sont éveillés.",
-    "debut": 4,
-    "fin": 11,
+    "phrase": "La nuit, tous les hiboux sont éveillés.",
+    "debut": 0,
+    "fin": 7,
     "fonction": "CCT",
     "source": "synthese-p3"
   },
   {
-    "phrase": "12. La nuit, tous les hiboux sont éveillés.",
-    "debut": 34,
-    "fin": 42,
+    "phrase": "La nuit, tous les hiboux sont éveillés.",
+    "debut": 30,
+    "fin": 38,
     "fonction": "Attribut du sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "13. Il s’assit sur le canapé.",
-    "debut": 15,
-    "fin": 28,
+    "phrase": "Il s’assit sur le canapé.",
+    "debut": 11,
+    "fin": 24,
     "fonction": "CCL",
     "source": "synthese-p3"
   },
   {
-    "phrase": "14. Il mangea sa soupe sans un bruit.",
-    "debut": 23,
-    "fin": 36,
+    "phrase": "Il mangea sa soupe sans un bruit.",
+    "debut": 19,
+    "fin": 32,
     "fonction": "CCM",
     "source": "synthese-p3"
   },
   {
-    "phrase": "15. Que serait ta vie si tu n’avais ta famille ?",
-    "debut": 15,
-    "fin": 21,
+    "phrase": "Que serait ta vie si tu n’avais ta famille ?",
+    "debut": 11,
+    "fin": 17,
     "fonction": "Sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "15. Que serait ta vie si tu n’avais ta famille ?",
-    "debut": 36,
-    "fin": 46,
+    "phrase": "Que serait ta vie si tu n’avais ta famille ?",
+    "debut": 32,
+    "fin": 42,
     "fonction": "COD",
     "source": "synthese-p3"
   },
   {
-    "phrase": "16. Il voulait prendre la fuite.",
-    "debut": 23,
-    "fin": 31,
+    "phrase": "Il voulait prendre la fuite.",
+    "debut": 19,
+    "fin": 27,
     "fonction": "COD",
     "source": "synthese-p3"
   },
   {
-    "phrase": "17. Il donna à chacun un bon conseil.",
-    "debut": 13,
-    "fin": 21,
+    "phrase": "Il donna à chacun un bon conseil.",
+    "debut": 9,
+    "fin": 17,
     "fonction": "COI",
     "source": "synthese-p3"
   },
   {
-    "phrase": "17. Il donna à chacun un bon conseil.",
-    "debut": 25,
-    "fin": 28,
+    "phrase": "Il donna à chacun un bon conseil.",
+    "debut": 21,
+    "fin": 24,
     "fonction": "Épithète",
     "source": "synthese-p3"
   },
   {
-    "phrase": "18. Les nouveaux joueurs sont bons.",
-    "debut": 8,
-    "fin": 16,
-    "fonction": "Épithète",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "18. Les nouveaux joueurs sont bons.",
-    "debut": 30,
-    "fin": 34,
-    "fonction": "Attribut du sujet",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "19. Les meilleurs gâteaux paraissent gras.",
-    "debut": 8,
-    "fin": 17,
-    "fonction": "Épithète",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "19. Les meilleurs gâteaux paraissent gras.",
-    "debut": 37,
-    "fin": 41,
-    "fonction": "Attribut du sujet",
-    "source": "synthese-p3"
-  },
-  {
-    "phrase": "20. Les anciennes maisons semblent solides.",
+    "phrase": "Les nouveaux joueurs sont bons.",
     "debut": 4,
-    "fin": 25,
+    "fin": 12,
+    "fonction": "Épithète",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Les nouveaux joueurs sont bons.",
+    "debut": 26,
+    "fin": 30,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Les meilleurs gâteaux paraissent gras.",
+    "debut": 4,
+    "fin": 13,
+    "fonction": "Épithète",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Les meilleurs gâteaux paraissent gras.",
+    "debut": 33,
+    "fin": 37,
+    "fonction": "Attribut du sujet",
+    "source": "synthese-p3"
+  },
+  {
+    "phrase": "Les anciennes maisons semblent solides.",
+    "debut": 0,
+    "fin": 21,
     "fonction": "Sujet",
     "source": "synthese-p3"
   },
   {
-    "phrase": "20. Les anciennes maisons semblent solides.",
-    "debut": 35,
-    "fin": 42,
+    "phrase": "Les anciennes maisons semblent solides.",
+    "debut": 31,
+    "fin": 38,
     "fonction": "Attribut du sujet",
     "source": "synthese-p3"
   }
