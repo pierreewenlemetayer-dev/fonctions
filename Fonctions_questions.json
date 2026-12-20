@@ -2289,16 +2289,16 @@
     "source": "5e-18"
   },
   {
-    "phrase": "Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de",
+    "phrase": "Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de grandes avenues.",
     "debut": 32,
     "fin": 51,
     "fonction": "COD",
     "source": "5e-18"
   },
   {
-    "phrase": "grandes avenues.",
-    "debut": 0,
-    "fin": 7,
+    "phrase": "Tout changea  lorsqu'on abattit les vieux immeubles, lorsqu'on perça de grandes avenues.",
+    "debut": 72,
+    "fin": 79,
     "fonction": "Épithète",
     "source": "5e-18"
   },
@@ -2317,14 +2317,14 @@
     "source": "5e-18"
   },
   {
-    "phrase": "Je suppose qu'elle est allée faire des courses",
+    "phrase": "Je suppose qu'elle est allée faire des courses.",
     "debut": 0,
     "fin": 2,
     "fonction": "Sujet",
     "source": "5e-19"
   },
   {
-    "phrase": "Je suppose qu'elle est allée faire des courses",
+    "phrase": "Je suppose qu'elle est allée faire des courses.",
     "debut": 11,
     "fin": 46,
     "fonction": "COD",
@@ -2387,142 +2387,142 @@
     "source": "5e-19"
   },
   {
-    "phrase": "​L’élève qui a gagné le prix est très content.",
-    "debut": 21,
-    "fin": 28,
-    "fonction": "COD",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​L’élève qui a gagné le prix est très content.",
-    "debut": 33,
-    "fin": 45,
-    "fonction": "Attribut du sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​Le livre que j’ai lu hier est fascinant.",
-    "debut": 10,
-    "fin": 13,
-    "fonction": "COD",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​Le livre que j’ai lu hier est fascinant.",
-    "debut": 31,
-    "fin": 40,
-    "fonction": "Attribut du sujet",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​Voici le jardin où nous jouions quand nous étions enfants.",
-    "debut": 7,
-    "fin": 16,
-    "fonction": "COD",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​Voici le jardin où nous jouions quand nous étions enfants.",
-    "debut": 33,
-    "fin": 58,
-    "fonction": "CCT",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​C’est un film dont tout le monde parle.",
-    "debut": 15,
-    "fin": 19,
-    "fonction": "COI",
-    "source": "5e-20"
-  },
-  {
-    "phrase": "​C’est un film dont tout le monde parle.",
+    "phrase": "L’élève qui a gagné le prix est très content.",
     "debut": 20,
-    "fin": 33,
+    "fin": 27,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "L’élève qui a gagné le prix est très content.",
+    "debut": 32,
+    "fin": 44,
+    "fonction": "Attribut du sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "Le livre que j’ai lu hier est fascinant.",
+    "debut": 9,
+    "fin": 12,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "Le livre que j’ai lu hier est fascinant.",
+    "debut": 30,
+    "fin": 39,
+    "fonction": "Attribut du sujet",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 6,
+    "fin": 15,
+    "fonction": "COD",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "Voici le jardin où nous jouions quand nous étions enfants.",
+    "debut": 32,
+    "fin": 57,
+    "fonction": "CCT",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "C’est un film dont tout le monde parle.",
+    "debut": 14,
+    "fin": 18,
+    "fonction": "COI",
+    "source": "5e-20"
+  },
+  {
+    "phrase": "C’est un film dont tout le monde parle.",
+    "debut": 19,
+    "fin": 32,
     "fonction": "Sujet",
     "source": "5e-20"
   },
   {
-    "phrase": "​Les amis avec qui je suis parti en voyage habitent à Québec.",
-    "debut": 1,
-    "fin": 42,
+    "phrase": "Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 0,
+    "fin": 41,
     "fonction": "Sujet",
     "source": "5e-20"
   },
   {
-    "phrase": "​Les amis avec qui je suis parti en voyage habitent à Québec.",
-    "debut": 52,
-    "fin": 60,
+    "phrase": "Les amis avec qui je suis parti en voyage habitent à Québec.",
+    "debut": 51,
+    "fin": 59,
     "fonction": "CCL",
     "source": "5e-20"
   },
   {
-    "phrase": "​ Il m’a dit qu’il viendrait tard.",
-    "debut": 5,
-    "fin": 7,
+    "phrase": "Il m’a dit qu’il viendrait tard.",
+    "debut": 3,
+    "fin": 5,
     "fonction": "COI",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Il m’a dit qu’il viendrait tard.",
-    "debut": 29,
-    "fin": 33,
+    "phrase": "Il m’a dit qu’il viendrait tard.",
+    "debut": 27,
+    "fin": 31,
     "fonction": "CCT",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Voici le livre que j’ai emprunté à la bibliothèque.",
-    "debut": 8,
-    "fin": 16,
+    "phrase": "Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 6,
+    "fin": 14,
     "fonction": "COD",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Voici le livre que j’ai emprunté à la bibliothèque.",
-    "debut": 35,
-    "fin": 52,
+    "phrase": "Voici le livre que j’ai emprunté à la bibliothèque.",
+    "debut": 33,
+    "fin": 50,
     "fonction": "CCL",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Comme elle était fatiguée, elle s’est couchée tôt.",
-    "debut": 2,
-    "fin": 27,
+    "phrase": "Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 0,
+    "fin": 25,
     "fonction": "CC de cause",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Comme elle était fatiguée, elle s’est couchée tôt.",
-    "debut": 48,
-    "fin": 51,
+    "phrase": "Comme elle était fatiguée, elle s’est couchée tôt.",
+    "debut": 46,
+    "fin": 49,
     "fonction": "CCT",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Il ignore pourquoi elle est partie.",
-    "debut": 2,
-    "fin": 4,
+    "phrase": "Il ignore pourquoi elle est partie.",
+    "debut": 0,
+    "fin": 2,
     "fonction": "Sujet",
     "source": "5e-21"
   },
   {
-    "phrase": "​ Il ignore pourquoi elle est partie.",
-    "debut": 12,
-    "fin": 36,
+    "phrase": "Il ignore pourquoi elle est partie.",
+    "debut": 10,
+    "fin": 34,
     "fonction": "COD",
     "source": "5e-21"
   },
   {
-    "phrase": "​ L’enfant dont je parle est très intelligent.",
-    "debut": 2,
-    "fin": 24,
+    "phrase": "L’enfant dont je parle est très intelligent.",
+    "debut": 0,
+    "fin": 22,
     "fonction": "Sujet",
     "source": "5e-21"
   },
   {
-    "phrase": "​ L’enfant dont je parle est très intelligent.",
-    "debut": 29,
-    "fin": 45,
+    "phrase": "L’enfant dont je parle est très intelligent.",
+    "debut": 27,
+    "fin": 43,
     "fonction": "Attribut du sujet",
     "source": "5e-21"
   },
@@ -3465,7 +3465,7 @@
     "source": "synthese-p2-ex3"
   },
   {
-    "phrase": "On voit tout en bas, dans la ville, les toits gris",
+    "phrase": "On voit tout en bas, dans la ville, les toits gris.",
     "debut": 0,
     "fin": 2,
     "fonction": "Sujet",
